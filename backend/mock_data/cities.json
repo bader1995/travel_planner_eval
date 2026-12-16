@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "simulated": true,
+  "currency": "USD",
+  "note": "Fictional data for offline testing; not real offers."
+ },
+ "cities": {
+  "Casablanca": {
+   "iata": "CMN",
+   "lat": 33.5731,
+   "lon": -7.5898,
+   "country": "MA",
+   "hotel_level": 55,
+   "carriers": [
+    "Royal Air Maroc"
+   ],
+   "aliases": [
+    "casablanca",
+    "casa",
+    "cmn"
+   ]
+  },
+  "Marrakech": {
+   "iata": "RAK",
+   "lat": 31.6295,
+   "lon": -7.9811,
+   "country": "MA",
+   "hotel_level": 50,
+   "carriers": [
+    "Royal Air Maroc"
+   ],
+   "aliases": [
+    "marrakech",
+    "marrakesh",
+    "rak"
+   ]
+  },
+  "Paris": {
+   "iata": "CDG",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "country": "FR",
+   "hotel_level": 150,
+   "carriers": [
+    "Air France",
+    "Transavia"
+   ],
+   "aliases": [
+    "paris",
+    "cdg",
+    "ory"
+   ]
+  },
+  "Madrid": {
+   "iata": "MAD",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "country": "ES",
+   "hotel_level": 100,
+   "carriers": [
+    "Iberia",
+    "Vueling"
+   ],
+   "aliases": [
+    "madrid",
+    "mad"
+   ]
+  },
+  "Barcelona": {
+   "iata": "BCN",
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "country": "ES",
+   "hotel_level": 115,
+   "carriers": [
+    "Vueling",
+    "Iberia"
+   ],
+   "aliases": [
+    "barcelona",
+    "bcn"
+   ]
+  },
+  "Rome": {
+   "iata": "FCO",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "country": "IT",
+   "hotel_level": 120,
+   "carriers": [
+    "ITA Airways"
+   ],
+   "aliases": [
+    "rome",
+    "roma",
+    "fco"
+   ]
+  },
+  "London": {
+   "iata": "LHR",
+   "lat": 51.5072,
+   "lon": -0.1276,
+   "country": "GB",
+   "hotel_level": 170,
+   "carriers": [
+    "British Airways",
+    "easyJet"
+   ],
+   "aliases": [
+    "london",
+    "lhr",
+    "lgw"
+   ]
+  },
+  "Lisbon": {
+   "iata": "LIS",
+   "lat": 38.7223,
+   "lon": -9.1393,
+   "country": "PT",
+   "hotel_level": 95,
+   "carriers": [
+    "TAP Air Portugal"
+   ],
+   "aliases": [
+    "lisbon",
+    "lisboa",
+    "lis"
+   ]
+  },
+  "Istanbul": {
+   "iata": "IST",
+   "lat": 41.0082,
+   "lon": 28.9784,
+   "country": "TR",
+   "hotel_level": 75,
+   "carriers": [
+    "Turkish Airlines",
+    "Pegasus"
+   ],
+   "aliases": [
+    "istanbul",
+    "ist"
+   ]
+  },
+  "Dubai": {
+   "iata": "DXB",
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "country": "AE",
+   "hotel_level": 130,
+   "carriers": [
+    "Emirates",
+    "flydubai"
+   ],
+   "aliases": [
+    "dubai",
+    "dxb"
+   ]
+  },
+  "Amsterdam": {
+   "iata": "AMS",
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "country": "NL",
+   "hotel_level": 150,
+   "carriers": [
+    "KLM",
+    "Transavia"
+   ],
+   "aliases": [
+    "amsterdam",
+    "ams"
+   ]
+  },
+  "Berlin": {
+   "iata": "BER",
+   "lat": 52.52,
+   "lon": 13.405,
+   "country": "DE",
+   "hotel_level": 95,
+   "carriers": [
+    "Lufthansa",
+    "Eurowings"
+   ],
+   "aliases": [
+    "berlin",
+    "ber"
+   ]
+  },
+  "New York": {
+   "iata": "JFK",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "country": "US",
+   "hotel_level": 220,
+   "carriers": [
+    "Delta",
+    "JetBlue"
+   ],
+   "aliases": [
+    "new york",
+    "nyc",
+    "jfk"
+   ]
+  },
+  "Tokyo": {
+   "iata": "HND",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "country": "JP",
+   "hotel_level": 130,
+   "carriers": [
+    "Japan Airlines",
+    "ANA"
+   ],
+   "aliases": [
+    "tokyo",
+    "hnd",
+    "nrt"
+   ]
+  }
+ }
+}

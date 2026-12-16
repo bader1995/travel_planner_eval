@@ -1,0 +1,2709 @@
+{
+ "meta": {
+  "simulated": true,
+  "currency": "USD",
+  "note": "Fictional data for offline testing; not real offers."
+ },
+ "routes": [
+  {
+   "origin": "Casablanca",
+   "destination": "Marrakech",
+   "flights": [
+    {
+     "airline": "Air France",
+     "price_pp": 84.52,
+     "stops": 2,
+     "leg_minutes": 377,
+     "out_dep": "11:45",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 102.39,
+     "stops": 1,
+     "leg_minutes": 241,
+     "out_dep": "06:30",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 103.22,
+     "stops": 1,
+     "leg_minutes": 154,
+     "out_dep": "15:15",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 115.22,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "13:30",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 123.29,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "13:30",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 123.78,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "13:15",
+     "ret_dep": "15:45"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Paris",
+   "flights": [
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 164.39,
+     "stops": 2,
+     "leg_minutes": 491,
+     "out_dep": "06:45",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 209.96,
+     "stops": 0,
+     "leg_minutes": 177,
+     "out_dep": "13:30",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 223.83,
+     "stops": 1,
+     "leg_minutes": 272,
+     "out_dep": "21:15",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 226.27,
+     "stops": 0,
+     "leg_minutes": 177,
+     "out_dep": "07:00",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 232.02,
+     "stops": 0,
+     "leg_minutes": 177,
+     "out_dep": "07:30",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 245.22,
+     "stops": 1,
+     "leg_minutes": 316,
+     "out_dep": "09:45",
+     "ret_dep": "17:15"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Madrid",
+   "flights": [
+    {
+     "airline": "Air France",
+     "price_pp": 118.76,
+     "stops": 1,
+     "leg_minutes": 223,
+     "out_dep": "21:15",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 131.4,
+     "stops": 1,
+     "leg_minutes": 223,
+     "out_dep": "09:45",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 133.47,
+     "stops": 1,
+     "leg_minutes": 261,
+     "out_dep": "11:15",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 135.6,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "06:15",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Iberia",
+     "price_pp": 149.75,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "09:00",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 159.09,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "11:45",
+     "ret_dep": "08:30"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Barcelona",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 137.01,
+     "stops": 1,
+     "leg_minutes": 266,
+     "out_dep": "09:15",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 152.13,
+     "stops": 1,
+     "leg_minutes": 231,
+     "out_dep": "08:00",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 165.01,
+     "stops": 0,
+     "leg_minutes": 127,
+     "out_dep": "11:00",
+     "ret_dep": "09:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 173.42,
+     "stops": 0,
+     "leg_minutes": 127,
+     "out_dep": "08:15",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 197.66,
+     "stops": 1,
+     "leg_minutes": 316,
+     "out_dep": "15:45",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 205.87,
+     "stops": 0,
+     "leg_minutes": 127,
+     "out_dep": "19:30",
+     "ret_dep": "09:15"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Rome",
+   "flights": [
+    {
+     "airline": "Wizz Air",
+     "price_pp": 162.41,
+     "stops": 2,
+     "leg_minutes": 466,
+     "out_dep": "09:00",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 224.52,
+     "stops": 2,
+     "leg_minutes": 400,
+     "out_dep": "09:45",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 230.0,
+     "stops": 1,
+     "leg_minutes": 288,
+     "out_dep": "11:00",
+     "ret_dep": "11:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 232.65,
+     "stops": 0,
+     "leg_minutes": 184,
+     "out_dep": "06:00",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 257.22,
+     "stops": 1,
+     "leg_minutes": 341,
+     "out_dep": "11:30",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 280.0,
+     "stops": 0,
+     "leg_minutes": 184,
+     "out_dep": "17:00",
+     "ret_dep": "09:45"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "London",
+   "flights": [
+    {
+     "airline": "Air France",
+     "price_pp": 202.41,
+     "stops": 1,
+     "leg_minutes": 347,
+     "out_dep": "17:45",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 235.71,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "17:00",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 242.36,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "13:15",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 247.19,
+     "stops": 1,
+     "leg_minutes": 314,
+     "out_dep": "21:00",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 257.36,
+     "stops": 1,
+     "leg_minutes": 362,
+     "out_dep": "17:30",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 274.87,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "06:30",
+     "ret_dep": "08:45"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Lisbon",
+   "flights": [
+    {
+     "airline": "Air France",
+     "price_pp": 80.53,
+     "stops": 2,
+     "leg_minutes": 375,
+     "out_dep": "19:45",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "TAP Air Portugal",
+     "price_pp": 113.0,
+     "stops": 0,
+     "leg_minutes": 79,
+     "out_dep": "07:15",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 117.13,
+     "stops": 2,
+     "leg_minutes": 339,
+     "out_dep": "11:00",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 122.78,
+     "stops": 1,
+     "leg_minutes": 222,
+     "out_dep": "21:00",
+     "ret_dep": "13:00"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 145.58,
+     "stops": 0,
+     "leg_minutes": 79,
+     "out_dep": "21:00",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 149.25,
+     "stops": 0,
+     "leg_minutes": 79,
+     "out_dep": "11:45",
+     "ret_dep": "11:30"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Istanbul",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 275.34,
+     "stops": 2,
+     "leg_minutes": 567,
+     "out_dep": "08:45",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "Pegasus",
+     "price_pp": 278.57,
+     "stops": 1,
+     "leg_minutes": 444,
+     "out_dep": "19:45",
+     "ret_dep": "09:15"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 327.75,
+     "stops": 1,
+     "leg_minutes": 455,
+     "out_dep": "19:15",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 365.97,
+     "stops": 1,
+     "leg_minutes": 461,
+     "out_dep": "17:30",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 390.17,
+     "stops": 1,
+     "leg_minutes": 473,
+     "out_dep": "21:45",
+     "ret_dep": "17:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 393.53,
+     "stops": 0,
+     "leg_minutes": 283,
+     "out_dep": "15:30",
+     "ret_dep": "13:00"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Dubai",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 469.73,
+     "stops": 2,
+     "leg_minutes": 790,
+     "out_dep": "06:00",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 508.03,
+     "stops": 1,
+     "leg_minutes": 574,
+     "out_dep": "13:30",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 508.06,
+     "stops": 1,
+     "leg_minutes": 636,
+     "out_dep": "11:30",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 521.13,
+     "stops": 2,
+     "leg_minutes": 688,
+     "out_dep": "09:45",
+     "ret_dep": "11:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 588.06,
+     "stops": 1,
+     "leg_minutes": 657,
+     "out_dep": "13:45",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 622.98,
+     "stops": 1,
+     "leg_minutes": 606,
+     "out_dep": "19:15",
+     "ret_dep": "13:15"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Amsterdam",
+   "flights": [
+    {
+     "airline": "Vueling",
+     "price_pp": 235.2,
+     "stops": 1,
+     "leg_minutes": 392,
+     "out_dep": "21:45",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 247.92,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "19:15",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 264.11,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "08:15",
+     "ret_dep": "13:00"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 273.97,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "08:30",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 274.56,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "17:45",
+     "ret_dep": "09:45"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 278.73,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "19:30",
+     "ret_dep": "17:45"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Berlin",
+   "flights": [
+    {
+     "airline": "Vueling",
+     "price_pp": 227.91,
+     "stops": 1,
+     "leg_minutes": 372,
+     "out_dep": "19:30",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 249.18,
+     "stops": 1,
+     "leg_minutes": 320,
+     "out_dep": "11:15",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 270.45,
+     "stops": 2,
+     "leg_minutes": 605,
+     "out_dep": "13:30",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 278.51,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "09:15",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 289.9,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "17:45",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 375.24,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "07:30",
+     "ret_dep": "17:45"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "New York",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 509.81,
+     "stops": 1,
+     "leg_minutes": 658,
+     "out_dep": "19:30",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 510.64,
+     "stops": 2,
+     "leg_minutes": 686,
+     "out_dep": "19:30",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "JetBlue",
+     "price_pp": 511.26,
+     "stops": 1,
+     "leg_minutes": 620,
+     "out_dep": "09:30",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 516.71,
+     "stops": 1,
+     "leg_minutes": 580,
+     "out_dep": "09:00",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 544.56,
+     "stops": 0,
+     "leg_minutes": 470,
+     "out_dep": "06:15",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 679.32,
+     "stops": 0,
+     "leg_minutes": 470,
+     "out_dep": "19:30",
+     "ret_dep": "21:30"
+    }
+   ]
+  },
+  {
+   "origin": "Casablanca",
+   "destination": "Tokyo",
+   "flights": [
+    {
+     "airline": "Japan Airlines",
+     "price_pp": 698.55,
+     "stops": 2,
+     "leg_minutes": 1249,
+     "out_dep": "13:45",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 805.24,
+     "stops": 1,
+     "leg_minutes": 1077,
+     "out_dep": "15:30",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 818.18,
+     "stops": 1,
+     "leg_minutes": 1030,
+     "out_dep": "13:15",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "ANA",
+     "price_pp": 835.1,
+     "stops": 1,
+     "leg_minutes": 1064,
+     "out_dep": "08:15",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 857.51,
+     "stops": 2,
+     "leg_minutes": 1195,
+     "out_dep": "21:45",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 917.01,
+     "stops": 1,
+     "leg_minutes": 1046,
+     "out_dep": "11:15",
+     "ret_dep": "19:45"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 63.54,
+     "stops": 2,
+     "leg_minutes": 281,
+     "out_dep": "08:30",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 73.33,
+     "stops": 1,
+     "leg_minutes": 213,
+     "out_dep": "09:15",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 86.58,
+     "stops": 1,
+     "leg_minutes": 197,
+     "out_dep": "15:30",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 99.25,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "11:45",
+     "ret_dep": "11:30"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 102.16,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "19:30",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 127.08,
+     "stops": 0,
+     "leg_minutes": 51,
+     "out_dep": "15:30",
+     "ret_dep": "19:00"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 192.22,
+     "stops": 1,
+     "leg_minutes": 360,
+     "out_dep": "09:00",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 194.4,
+     "stops": 1,
+     "leg_minutes": 315,
+     "out_dep": "15:15",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 210.71,
+     "stops": 0,
+     "leg_minutes": 177,
+     "out_dep": "19:15",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 226.84,
+     "stops": 1,
+     "leg_minutes": 272,
+     "out_dep": "08:15",
+     "ret_dep": "11:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 246.71,
+     "stops": 1,
+     "leg_minutes": 293,
+     "out_dep": "06:15",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 256.55,
+     "stops": 0,
+     "leg_minutes": 177,
+     "out_dep": "09:00",
+     "ret_dep": "13:00"
+    }
+   ]
+  },
+  {
+   "origin": "Madrid",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Transavia",
+     "price_pp": 111.62,
+     "stops": 2,
+     "leg_minutes": 300,
+     "out_dep": "11:45",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 133.04,
+     "stops": 2,
+     "leg_minutes": 362,
+     "out_dep": "17:15",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 136.35,
+     "stops": 1,
+     "leg_minutes": 196,
+     "out_dep": "06:45",
+     "ret_dep": "09:15"
+    },
+    {
+     "airline": "Iberia",
+     "price_pp": 149.8,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "07:15",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 182.63,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "15:30",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 183.17,
+     "stops": 0,
+     "leg_minutes": 98,
+     "out_dep": "11:30",
+     "ret_dep": "21:30"
+    }
+   ]
+  },
+  {
+   "origin": "Barcelona",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Lufthansa",
+     "price_pp": 140.35,
+     "stops": 2,
+     "leg_minutes": 295,
+     "out_dep": "11:45",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 143.87,
+     "stops": 1,
+     "leg_minutes": 289,
+     "out_dep": "13:45",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 152.06,
+     "stops": 1,
+     "leg_minutes": 251,
+     "out_dep": "17:15",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 159.75,
+     "stops": 1,
+     "leg_minutes": 217,
+     "out_dep": "19:00",
+     "ret_dep": "08:30"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 179.77,
+     "stops": 1,
+     "leg_minutes": 262,
+     "out_dep": "17:30",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 240.92,
+     "stops": 0,
+     "leg_minutes": 127,
+     "out_dep": "21:30",
+     "ret_dep": "21:45"
+    }
+   ]
+  },
+  {
+   "origin": "Rome",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Transavia",
+     "price_pp": 215.99,
+     "stops": 1,
+     "leg_minutes": 352,
+     "out_dep": "09:15",
+     "ret_dep": "11:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 233.69,
+     "stops": 0,
+     "leg_minutes": 184,
+     "out_dep": "09:45",
+     "ret_dep": "13:00"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 237.91,
+     "stops": 1,
+     "leg_minutes": 331,
+     "out_dep": "06:15",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 244.64,
+     "stops": 1,
+     "leg_minutes": 336,
+     "out_dep": "15:15",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 250.35,
+     "stops": 1,
+     "leg_minutes": 366,
+     "out_dep": "15:30",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 279.02,
+     "stops": 0,
+     "leg_minutes": 184,
+     "out_dep": "13:45",
+     "ret_dep": "09:00"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 229.74,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "21:30",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 236.16,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "06:15",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 275.39,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "13:00",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 296.02,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "06:45",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 306.89,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "21:45",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 337.22,
+     "stops": 0,
+     "leg_minutes": 191,
+     "out_dep": "17:30",
+     "ret_dep": "13:15"
+    }
+   ]
+  },
+  {
+   "origin": "Lisbon",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 100.85,
+     "stops": 1,
+     "leg_minutes": 201,
+     "out_dep": "13:00",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 102.79,
+     "stops": 1,
+     "leg_minutes": 164,
+     "out_dep": "17:00",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 108.97,
+     "stops": 1,
+     "leg_minutes": 231,
+     "out_dep": "13:30",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 132.11,
+     "stops": 1,
+     "leg_minutes": 213,
+     "out_dep": "21:15",
+     "ret_dep": "08:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 136.7,
+     "stops": 1,
+     "leg_minutes": 195,
+     "out_dep": "15:15",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 149.98,
+     "stops": 0,
+     "leg_minutes": 79,
+     "out_dep": "15:15",
+     "ret_dep": "08:30"
+    }
+   ]
+  },
+  {
+   "origin": "Istanbul",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 271.75,
+     "stops": 1,
+     "leg_minutes": 401,
+     "out_dep": "09:30",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 288.58,
+     "stops": 2,
+     "leg_minutes": 599,
+     "out_dep": "06:00",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 299.86,
+     "stops": 2,
+     "leg_minutes": 467,
+     "out_dep": "08:00",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 336.43,
+     "stops": 1,
+     "leg_minutes": 387,
+     "out_dep": "11:15",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 363.2,
+     "stops": 0,
+     "leg_minutes": 283,
+     "out_dep": "07:30",
+     "ret_dep": "08:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 369.5,
+     "stops": 1,
+     "leg_minutes": 432,
+     "out_dep": "09:45",
+     "ret_dep": "08:15"
+    }
+   ]
+  },
+  {
+   "origin": "Dubai",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 487.8,
+     "stops": 2,
+     "leg_minutes": 786,
+     "out_dep": "21:45",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 493.91,
+     "stops": 1,
+     "leg_minutes": 642,
+     "out_dep": "11:45",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 503.03,
+     "stops": 1,
+     "leg_minutes": 636,
+     "out_dep": "11:00",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "flydubai",
+     "price_pp": 514.88,
+     "stops": 0,
+     "leg_minutes": 490,
+     "out_dep": "07:30",
+     "ret_dep": "09:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 549.96,
+     "stops": 1,
+     "leg_minutes": 594,
+     "out_dep": "21:00",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 591.85,
+     "stops": 1,
+     "leg_minutes": 647,
+     "out_dep": "19:15",
+     "ret_dep": "21:45"
+    }
+   ]
+  },
+  {
+   "origin": "Amsterdam",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "easyJet",
+     "price_pp": 195.77,
+     "stops": 2,
+     "leg_minutes": 551,
+     "out_dep": "08:15",
+     "ret_dep": "17:45"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 200.76,
+     "stops": 2,
+     "leg_minutes": 577,
+     "out_dep": "08:45",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 235.9,
+     "stops": 1,
+     "leg_minutes": 385,
+     "out_dep": "06:45",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 291.93,
+     "stops": 1,
+     "leg_minutes": 399,
+     "out_dep": "17:45",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 343.65,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "07:00",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 350.83,
+     "stops": 0,
+     "leg_minutes": 209,
+     "out_dep": "09:30",
+     "ret_dep": "08:00"
+    }
+   ]
+  },
+  {
+   "origin": "Berlin",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Transavia",
+     "price_pp": 244.32,
+     "stops": 1,
+     "leg_minutes": 355,
+     "out_dep": "11:30",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Eurowings",
+     "price_pp": 315.51,
+     "stops": 1,
+     "leg_minutes": 396,
+     "out_dep": "17:15",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 335.3,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "11:15",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 347.18,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "15:45",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 360.34,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "13:00",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 404.45,
+     "stops": 0,
+     "leg_minutes": 237,
+     "out_dep": "15:45",
+     "ret_dep": "07:00"
+    }
+   ]
+  },
+  {
+   "origin": "New York",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 364.47,
+     "stops": 2,
+     "leg_minutes": 800,
+     "out_dep": "08:45",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Delta",
+     "price_pp": 445.61,
+     "stops": 1,
+     "leg_minutes": 627,
+     "out_dep": "06:15",
+     "ret_dep": "11:45"
+    },
+    {
+     "airline": "JetBlue",
+     "price_pp": 488.65,
+     "stops": 1,
+     "leg_minutes": 555,
+     "out_dep": "06:45",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 497.42,
+     "stops": 1,
+     "leg_minutes": 625,
+     "out_dep": "06:30",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 527.58,
+     "stops": 0,
+     "leg_minutes": 470,
+     "out_dep": "06:45",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 553.96,
+     "stops": 0,
+     "leg_minutes": 470,
+     "out_dep": "19:00",
+     "ret_dep": "07:15"
+    }
+   ]
+  },
+  {
+   "origin": "Tokyo",
+   "destination": "Casablanca",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 852.0,
+     "stops": 1,
+     "leg_minutes": 1033,
+     "out_dep": "11:00",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 929.39,
+     "stops": 2,
+     "leg_minutes": 1129,
+     "out_dep": "19:15",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 987.06,
+     "stops": 1,
+     "leg_minutes": 1077,
+     "out_dep": "21:30",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Japan Airlines",
+     "price_pp": 1006.17,
+     "stops": 1,
+     "leg_minutes": 1016,
+     "out_dep": "19:15",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 1058.27,
+     "stops": 1,
+     "leg_minutes": 1051,
+     "out_dep": "21:30",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 1212.81,
+     "stops": 0,
+     "leg_minutes": 905,
+     "out_dep": "19:15",
+     "ret_dep": "11:30"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Paris",
+   "flights": [
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 213.69,
+     "stops": 2,
+     "leg_minutes": 391,
+     "out_dep": "09:30",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 215.58,
+     "stops": 1,
+     "leg_minutes": 343,
+     "out_dep": "17:30",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 244.16,
+     "stops": 1,
+     "leg_minutes": 288,
+     "out_dep": "17:15",
+     "ret_dep": "13:00"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 275.83,
+     "stops": 1,
+     "leg_minutes": 276,
+     "out_dep": "07:30",
+     "ret_dep": "15:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 279.55,
+     "stops": 0,
+     "leg_minutes": 193,
+     "out_dep": "17:45",
+     "ret_dep": "15:30"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 312.72,
+     "stops": 0,
+     "leg_minutes": 193,
+     "out_dep": "21:00",
+     "ret_dep": "07:30"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Madrid",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 140.71,
+     "stops": 1,
+     "leg_minutes": 218,
+     "out_dep": "19:00",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 145.02,
+     "stops": 1,
+     "leg_minutes": 206,
+     "out_dep": "11:30",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 152.89,
+     "stops": 1,
+     "leg_minutes": 268,
+     "out_dep": "08:30",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 186.41,
+     "stops": 0,
+     "leg_minutes": 114,
+     "out_dep": "17:45",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 200.66,
+     "stops": 0,
+     "leg_minutes": 114,
+     "out_dep": "07:00",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 209.29,
+     "stops": 0,
+     "leg_minutes": 114,
+     "out_dep": "17:15",
+     "ret_dep": "07:30"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Barcelona",
+   "flights": [
+    {
+     "airline": "easyJet",
+     "price_pp": 153.61,
+     "stops": 1,
+     "leg_minutes": 255,
+     "out_dep": "08:00",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 177.52,
+     "stops": 2,
+     "leg_minutes": 475,
+     "out_dep": "11:30",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 194.69,
+     "stops": 1,
+     "leg_minutes": 263,
+     "out_dep": "07:00",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 210.54,
+     "stops": 1,
+     "leg_minutes": 311,
+     "out_dep": "08:15",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 216.91,
+     "stops": 0,
+     "leg_minutes": 141,
+     "out_dep": "09:45",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "Iberia",
+     "price_pp": 243.39,
+     "stops": 0,
+     "leg_minutes": 141,
+     "out_dep": "11:00",
+     "ret_dep": "11:00"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "London",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 207.4,
+     "stops": 1,
+     "leg_minutes": 292,
+     "out_dep": "07:00",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 236.5,
+     "stops": 1,
+     "leg_minutes": 330,
+     "out_dep": "19:00",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 254.92,
+     "stops": 0,
+     "leg_minutes": 208,
+     "out_dep": "07:15",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 286.59,
+     "stops": 1,
+     "leg_minutes": 335,
+     "out_dep": "06:45",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 286.79,
+     "stops": 1,
+     "leg_minutes": 385,
+     "out_dep": "15:00",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 294.16,
+     "stops": 1,
+     "leg_minutes": 352,
+     "out_dep": "19:15",
+     "ret_dep": "07:45"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Rome",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 187.29,
+     "stops": 1,
+     "leg_minutes": 286,
+     "out_dep": "15:45",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 226.33,
+     "stops": 0,
+     "leg_minutes": 196,
+     "out_dep": "19:30",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 232.86,
+     "stops": 1,
+     "leg_minutes": 385,
+     "out_dep": "21:15",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 279.89,
+     "stops": 1,
+     "leg_minutes": 297,
+     "out_dep": "11:30",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 280.89,
+     "stops": 0,
+     "leg_minutes": 196,
+     "out_dep": "08:45",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 317.84,
+     "stops": 0,
+     "leg_minutes": 196,
+     "out_dep": "09:15",
+     "ret_dep": "11:00"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Lisbon",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 153.7,
+     "stops": 1,
+     "leg_minutes": 188,
+     "out_dep": "13:15",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 156.85,
+     "stops": 0,
+     "leg_minutes": 95,
+     "out_dep": "17:30",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 163.48,
+     "stops": 0,
+     "leg_minutes": 95,
+     "out_dep": "17:00",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 170.02,
+     "stops": 0,
+     "leg_minutes": 95,
+     "out_dep": "19:30",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 173.53,
+     "stops": 0,
+     "leg_minutes": 95,
+     "out_dep": "17:15",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "TAP Air Portugal",
+     "price_pp": 183.28,
+     "stops": 0,
+     "leg_minutes": 95,
+     "out_dep": "13:30",
+     "ret_dep": "07:00"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Istanbul",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 228.05,
+     "stops": 2,
+     "leg_minutes": 623,
+     "out_dep": "07:00",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 279.21,
+     "stops": 1,
+     "leg_minutes": 383,
+     "out_dep": "06:30",
+     "ret_dep": "17:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 325.61,
+     "stops": 1,
+     "leg_minutes": 437,
+     "out_dep": "21:00",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Royal Air Maroc",
+     "price_pp": 353.92,
+     "stops": 0,
+     "leg_minutes": 293,
+     "out_dep": "19:15",
+     "ret_dep": "11:00"
+    },
+    {
+     "airline": "Pegasus",
+     "price_pp": 390.84,
+     "stops": 0,
+     "leg_minutes": 293,
+     "out_dep": "08:15",
+     "ret_dep": "11:30"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 463.13,
+     "stops": 0,
+     "leg_minutes": 293,
+     "out_dep": "06:45",
+     "ret_dep": "08:00"
+    }
+   ]
+  },
+  {
+   "origin": "Marrakech",
+   "destination": "Dubai",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 488.54,
+     "stops": 1,
+     "leg_minutes": 576,
+     "out_dep": "17:45",
+     "ret_dep": "13:45"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 508.82,
+     "stops": 1,
+     "leg_minutes": 607,
+     "out_dep": "13:15",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 519.51,
+     "stops": 1,
+     "leg_minutes": 587,
+     "out_dep": "17:15",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 523.16,
+     "stops": 2,
+     "leg_minutes": 806,
+     "out_dep": "15:00",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "flydubai",
+     "price_pp": 592.49,
+     "stops": 1,
+     "leg_minutes": 659,
+     "out_dep": "13:45",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 612.44,
+     "stops": 1,
+     "leg_minutes": 649,
+     "out_dep": "11:45",
+     "ret_dep": "08:15"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Rome",
+   "flights": [
+    {
+     "airline": "ITA Airways",
+     "price_pp": 146.51,
+     "stops": 2,
+     "leg_minutes": 280,
+     "out_dep": "06:30",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 146.79,
+     "stops": 1,
+     "leg_minutes": 268,
+     "out_dep": "06:15",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 151.66,
+     "stops": 0,
+     "leg_minutes": 118,
+     "out_dep": "21:30",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 171.05,
+     "stops": 1,
+     "leg_minutes": 249,
+     "out_dep": "21:15",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 195.35,
+     "stops": 0,
+     "leg_minutes": 118,
+     "out_dep": "09:45",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Wizz Air",
+     "price_pp": 216.54,
+     "stops": 0,
+     "leg_minutes": 118,
+     "out_dep": "08:00",
+     "ret_dep": "07:15"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Madrid",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 110.22,
+     "stops": 2,
+     "leg_minutes": 294,
+     "out_dep": "07:30",
+     "ret_dep": "17:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 122.46,
+     "stops": 1,
+     "leg_minutes": 282,
+     "out_dep": "19:45",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 127.83,
+     "stops": 1,
+     "leg_minutes": 197,
+     "out_dep": "09:30",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 137.73,
+     "stops": 1,
+     "leg_minutes": 292,
+     "out_dep": "21:00",
+     "ret_dep": "08:15"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 139.39,
+     "stops": 1,
+     "leg_minutes": 294,
+     "out_dep": "07:45",
+     "ret_dep": "11:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 175.96,
+     "stops": 1,
+     "leg_minutes": 301,
+     "out_dep": "08:00",
+     "ret_dep": "21:45"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Barcelona",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 136.25,
+     "stops": 0,
+     "leg_minutes": 97,
+     "out_dep": "15:45",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 151.17,
+     "stops": 1,
+     "leg_minutes": 248,
+     "out_dep": "11:15",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Iberia",
+     "price_pp": 158.16,
+     "stops": 0,
+     "leg_minutes": 97,
+     "out_dep": "09:00",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 161.66,
+     "stops": 0,
+     "leg_minutes": 97,
+     "out_dep": "19:15",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 168.52,
+     "stops": 0,
+     "leg_minutes": 97,
+     "out_dep": "11:30",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 179.27,
+     "stops": 0,
+     "leg_minutes": 97,
+     "out_dep": "21:45",
+     "ret_dep": "09:15"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "London",
+   "flights": [
+    {
+     "airline": "easyJet",
+     "price_pp": 78.41,
+     "stops": 2,
+     "leg_minutes": 365,
+     "out_dep": "09:30",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Ryanair",
+     "price_pp": 80.38,
+     "stops": 2,
+     "leg_minutes": 369,
+     "out_dep": "07:00",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 84.28,
+     "stops": 1,
+     "leg_minutes": 145,
+     "out_dep": "15:00",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 111.36,
+     "stops": 1,
+     "leg_minutes": 224,
+     "out_dep": "11:30",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 131.17,
+     "stops": 0,
+     "leg_minutes": 61,
+     "out_dep": "21:30",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 134.07,
+     "stops": 0,
+     "leg_minutes": 61,
+     "out_dep": "11:00",
+     "ret_dep": "11:30"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Lisbon",
+   "flights": [
+    {
+     "airline": "easyJet",
+     "price_pp": 134.15,
+     "stops": 2,
+     "leg_minutes": 324,
+     "out_dep": "15:00",
+     "ret_dep": "09:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 152.85,
+     "stops": 1,
+     "leg_minutes": 275,
+     "out_dep": "21:00",
+     "ret_dep": "13:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 220.71,
+     "stops": 1,
+     "leg_minutes": 309,
+     "out_dep": "17:45",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 223.13,
+     "stops": 0,
+     "leg_minutes": 144,
+     "out_dep": "19:00",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 235.79,
+     "stops": 0,
+     "leg_minutes": 144,
+     "out_dep": "07:30",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "TAP Air Portugal",
+     "price_pp": 264.81,
+     "stops": 0,
+     "leg_minutes": 144,
+     "out_dep": "11:45",
+     "ret_dep": "08:45"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Amsterdam",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 76.92,
+     "stops": 2,
+     "leg_minutes": 311,
+     "out_dep": "08:30",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 94.53,
+     "stops": 1,
+     "leg_minutes": 222,
+     "out_dep": "17:15",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 110.15,
+     "stops": 1,
+     "leg_minutes": 151,
+     "out_dep": "19:15",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 118.83,
+     "stops": 1,
+     "leg_minutes": 216,
+     "out_dep": "15:15",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 141.73,
+     "stops": 0,
+     "leg_minutes": 67,
+     "out_dep": "11:00",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 149.51,
+     "stops": 0,
+     "leg_minutes": 67,
+     "out_dep": "13:00",
+     "ret_dep": "19:45"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Berlin",
+   "flights": [
+    {
+     "airline": "Eurowings",
+     "price_pp": 129.97,
+     "stops": 1,
+     "leg_minutes": 212,
+     "out_dep": "15:30",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 138.42,
+     "stops": 0,
+     "leg_minutes": 101,
+     "out_dep": "11:30",
+     "ret_dep": "13:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 140.09,
+     "stops": 0,
+     "leg_minutes": 101,
+     "out_dep": "17:45",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 145.5,
+     "stops": 0,
+     "leg_minutes": 101,
+     "out_dep": "19:30",
+     "ret_dep": "11:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 163.35,
+     "stops": 1,
+     "leg_minutes": 286,
+     "out_dep": "21:15",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 169.68,
+     "stops": 0,
+     "leg_minutes": 101,
+     "out_dep": "15:15",
+     "ret_dep": "21:45"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Istanbul",
+   "flights": [
+    {
+     "airline": "Pegasus",
+     "price_pp": 275.37,
+     "stops": 1,
+     "leg_minutes": 341,
+     "out_dep": "09:15",
+     "ret_dep": "07:30"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 275.71,
+     "stops": 0,
+     "leg_minutes": 204,
+     "out_dep": "19:00",
+     "ret_dep": "15:00"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 315.46,
+     "stops": 0,
+     "leg_minutes": 204,
+     "out_dep": "19:15",
+     "ret_dep": "19:00"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 321.14,
+     "stops": 0,
+     "leg_minutes": 204,
+     "out_dep": "15:15",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 354.83,
+     "stops": 0,
+     "leg_minutes": 204,
+     "out_dep": "15:45",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 357.3,
+     "stops": 0,
+     "leg_minutes": 204,
+     "out_dep": "06:00",
+     "ret_dep": "06:15"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "New York",
+   "flights": [
+    {
+     "airline": "Transavia",
+     "price_pp": 446.32,
+     "stops": 1,
+     "leg_minutes": 631,
+     "out_dep": "17:15",
+     "ret_dep": "07:00"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 548.98,
+     "stops": 1,
+     "leg_minutes": 556,
+     "out_dep": "11:45",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Delta",
+     "price_pp": 599.54,
+     "stops": 1,
+     "leg_minutes": 584,
+     "out_dep": "09:00",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "JetBlue",
+     "price_pp": 608.98,
+     "stops": 1,
+     "leg_minutes": 631,
+     "out_dep": "09:00",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 616.55,
+     "stops": 1,
+     "leg_minutes": 652,
+     "out_dep": "07:15",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 622.58,
+     "stops": 1,
+     "leg_minutes": 568,
+     "out_dep": "13:45",
+     "ret_dep": "13:00"
+    }
+   ]
+  },
+  {
+   "origin": "Paris",
+   "destination": "Tokyo",
+   "flights": [
+    {
+     "airline": "KLM",
+     "price_pp": 607.15,
+     "stops": 2,
+     "leg_minutes": 1083,
+     "out_dep": "08:15",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "ANA",
+     "price_pp": 667.91,
+     "stops": 1,
+     "leg_minutes": 941,
+     "out_dep": "07:45",
+     "ret_dep": "06:30"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 762.22,
+     "stops": 2,
+     "leg_minutes": 1085,
+     "out_dep": "07:30",
+     "ret_dep": "17:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 790.85,
+     "stops": 1,
+     "leg_minutes": 895,
+     "out_dep": "19:45",
+     "ret_dep": "19:30"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 797.54,
+     "stops": 0,
+     "leg_minutes": 763,
+     "out_dep": "09:30",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Japan Airlines",
+     "price_pp": 947.9,
+     "stops": 1,
+     "leg_minutes": 850,
+     "out_dep": "06:45",
+     "ret_dep": "13:00"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Paris",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 79.34,
+     "stops": 1,
+     "leg_minutes": 171,
+     "out_dep": "08:30",
+     "ret_dep": "15:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 79.92,
+     "stops": 1,
+     "leg_minutes": 230,
+     "out_dep": "06:30",
+     "ret_dep": "15:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 82.05,
+     "stops": 1,
+     "leg_minutes": 147,
+     "out_dep": "09:15",
+     "ret_dep": "21:45"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 96.67,
+     "stops": 0,
+     "leg_minutes": 61,
+     "out_dep": "09:30",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 111.58,
+     "stops": 0,
+     "leg_minutes": 61,
+     "out_dep": "07:00",
+     "ret_dep": "17:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 133.37,
+     "stops": 0,
+     "leg_minutes": 61,
+     "out_dep": "15:00",
+     "ret_dep": "15:00"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Rome",
+   "flights": [
+    {
+     "airline": "Wizz Air",
+     "price_pp": 145.3,
+     "stops": 1,
+     "leg_minutes": 326,
+     "out_dep": "13:15",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 183.54,
+     "stops": 1,
+     "leg_minutes": 329,
+     "out_dep": "19:00",
+     "ret_dep": "07:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 194.54,
+     "stops": 1,
+     "leg_minutes": 255,
+     "out_dep": "21:45",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 195.07,
+     "stops": 1,
+     "leg_minutes": 262,
+     "out_dep": "08:30",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "Vueling",
+     "price_pp": 199.26,
+     "stops": 0,
+     "leg_minutes": 143,
+     "out_dep": "19:30",
+     "ret_dep": "17:30"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 209.14,
+     "stops": 0,
+     "leg_minutes": 143,
+     "out_dep": "11:30",
+     "ret_dep": "19:00"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Madrid",
+   "flights": [
+    {
+     "airline": "Ryanair",
+     "price_pp": 143.01,
+     "stops": 1,
+     "leg_minutes": 306,
+     "out_dep": "19:30",
+     "ret_dep": "21:15"
+    },
+    {
+     "airline": "Transavia",
+     "price_pp": 172.23,
+     "stops": 1,
+     "leg_minutes": 268,
+     "out_dep": "21:30",
+     "ret_dep": "08:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 186.72,
+     "stops": 1,
+     "leg_minutes": 215,
+     "out_dep": "13:00",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 206.78,
+     "stops": 0,
+     "leg_minutes": 130,
+     "out_dep": "11:00",
+     "ret_dep": "11:15"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 207.64,
+     "stops": 0,
+     "leg_minutes": 130,
+     "out_dep": "15:00",
+     "ret_dep": "09:30"
+    },
+    {
+     "airline": "KLM",
+     "price_pp": 229.42,
+     "stops": 0,
+     "leg_minutes": 130,
+     "out_dep": "08:30",
+     "ret_dep": "15:30"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "New York",
+   "flights": [
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 374.77,
+     "stops": 2,
+     "leg_minutes": 779,
+     "out_dep": "19:45",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Delta",
+     "price_pp": 445.57,
+     "stops": 1,
+     "leg_minutes": 602,
+     "out_dep": "15:30",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 505.3,
+     "stops": 1,
+     "leg_minutes": 628,
+     "out_dep": "21:45",
+     "ret_dep": "19:45"
+    },
+    {
+     "airline": "JetBlue",
+     "price_pp": 515.33,
+     "stops": 0,
+     "leg_minutes": 453,
+     "out_dep": "08:45",
+     "ret_dep": "06:15"
+    },
+    {
+     "airline": "Lufthansa",
+     "price_pp": 573.83,
+     "stops": 1,
+     "leg_minutes": 587,
+     "out_dep": "06:45",
+     "ret_dep": "13:15"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 575.88,
+     "stops": 0,
+     "leg_minutes": 453,
+     "out_dep": "11:45",
+     "ret_dep": "09:30"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Dubai",
+   "flights": [
+    {
+     "airline": "Emirates",
+     "price_pp": 483.99,
+     "stops": 0,
+     "leg_minutes": 446,
+     "out_dep": "11:45",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 484.0,
+     "stops": 1,
+     "leg_minutes": 530,
+     "out_dep": "19:45",
+     "ret_dep": "19:15"
+    },
+    {
+     "airline": "Air France",
+     "price_pp": 500.12,
+     "stops": 0,
+     "leg_minutes": 446,
+     "out_dep": "06:15",
+     "ret_dep": "07:45"
+    },
+    {
+     "airline": "flydubai",
+     "price_pp": 551.2,
+     "stops": 0,
+     "leg_minutes": 446,
+     "out_dep": "11:30",
+     "ret_dep": "09:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 576.86,
+     "stops": 1,
+     "leg_minutes": 603,
+     "out_dep": "19:30",
+     "ret_dep": "08:45"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 716.8,
+     "stops": 0,
+     "leg_minutes": 446,
+     "out_dep": "17:00",
+     "ret_dep": "06:45"
+    }
+   ]
+  },
+  {
+   "origin": "London",
+   "destination": "Tokyo",
+   "flights": [
+    {
+     "airline": "Japan Airlines",
+     "price_pp": 695.76,
+     "stops": 2,
+     "leg_minutes": 996,
+     "out_dep": "06:15",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "easyJet",
+     "price_pp": 728.46,
+     "stops": 1,
+     "leg_minutes": 875,
+     "out_dep": "13:15",
+     "ret_dep": "17:00"
+    },
+    {
+     "airline": "Emirates",
+     "price_pp": 747.22,
+     "stops": 2,
+     "leg_minutes": 974,
+     "out_dep": "09:45",
+     "ret_dep": "06:00"
+    },
+    {
+     "airline": "Qatar Airways",
+     "price_pp": 779.71,
+     "stops": 2,
+     "leg_minutes": 1018,
+     "out_dep": "17:30",
+     "ret_dep": "06:45"
+    },
+    {
+     "airline": "Turkish Airlines",
+     "price_pp": 780.71,
+     "stops": 2,
+     "leg_minutes": 986,
+     "out_dep": "13:15",
+     "ret_dep": "21:00"
+    },
+    {
+     "airline": "British Airways",
+     "price_pp": 868.34,
+     "stops": 1,
+     "leg_minutes": 912,
+     "out_dep": "08:00",
+     "ret_dep": "21:15"
+    }
+   ]
+  }
+ ]
+}

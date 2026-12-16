@@ -1,0 +1,1159 @@
+{
+ "meta": {
+  "simulated": true,
+  "currency": "USD",
+  "note": "Fictional data for offline testing; not real offers."
+ },
+ "trips": [
+  {
+   "id": "trip_01",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Marrakech",
+    "checkin": "2027-01-10",
+    "checkout": "2027-01-15",
+    "adults": 4,
+    "children": 1,
+    "budget": 3700,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Marrakech, 2027-01-10 to 2027-01-15, 4 adults, 1 child, budget 3700, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1671
+   }
+  },
+  {
+   "id": "trip_02",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Paris",
+    "checkin": "2027-01-13",
+    "checkout": "2027-01-19",
+    "adults": 2,
+    "children": 0,
+    "budget": 3000,
+    "interests": [
+     "nightlife",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Paris, 2027-01-13 to 2027-01-19, 2 adults, budget 3000, nightlife and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1355
+   }
+  },
+  {
+   "id": "trip_03",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Madrid",
+    "checkin": "2027-01-16",
+    "checkout": "2027-01-19",
+    "adults": 3,
+    "children": 0,
+    "budget": 1600,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Madrid, 2027-01-16 to 2027-01-19, 3 adults, budget 1600, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1058
+   }
+  },
+  {
+   "id": "trip_04",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Barcelona",
+    "checkin": "2027-01-19",
+    "checkout": "2027-01-24",
+    "adults": 2,
+    "children": 0,
+    "budget": 1100,
+    "interests": [
+     "museums",
+     "architecture"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Barcelona, 2027-01-19 to 2027-01-24, 2 adults, budget 1100, museums and architecture",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 969
+   }
+  },
+  {
+   "id": "trip_05",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Rome",
+    "checkin": "2027-01-22",
+    "checkout": "2027-01-26",
+    "adults": 2,
+    "children": 0,
+    "budget": 1950,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Rome, 2027-01-22 to 2027-01-26, 2 adults, budget 1950, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 893
+   }
+  },
+  {
+   "id": "trip_06",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "London",
+    "checkin": "2027-01-25",
+    "checkout": "2027-01-30",
+    "adults": 1,
+    "children": 0,
+    "budget": 1250,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to London, 2027-01-25 to 2027-01-30, 1 adult, budget 1250, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 837
+   }
+  },
+  {
+   "id": "trip_07",
+   "difficulty": "infeasible",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Lisbon",
+    "checkin": "2027-01-28",
+    "checkout": "2027-02-01",
+    "adults": 4,
+    "children": 2,
+    "budget": 1000,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Lisbon, 2027-01-28 to 2027-02-01, 4 adults, 2 children, budget 1000, family and parks",
+   "expected": {
+    "feasible": false,
+    "approx_min_cost_usd": 1843
+   }
+  },
+  {
+   "id": "trip_08",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Istanbul",
+    "checkin": "2027-01-31",
+    "checkout": "2027-02-03",
+    "adults": 2,
+    "children": 0,
+    "budget": 1050,
+    "interests": [
+     "history",
+     "walking"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Istanbul, 2027-01-31 to 2027-02-03, 2 adults, budget 1050, history and walking",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 914
+   }
+  },
+  {
+   "id": "trip_09",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Dubai",
+    "checkin": "2027-02-03",
+    "checkout": "2027-02-06",
+    "adults": 2,
+    "children": 0,
+    "budget": 2100,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Dubai, 2027-02-03 to 2027-02-06, 2 adults, budget 2100, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1389
+   }
+  },
+  {
+   "id": "trip_10",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Amsterdam",
+    "checkin": "2027-02-06",
+    "checkout": "2027-02-12",
+    "adults": 2,
+    "children": 2,
+    "budget": 4900,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Amsterdam, 2027-02-06 to 2027-02-12, 2 adults, 2 children, budget 4900, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2233
+   }
+  },
+  {
+   "id": "trip_11",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Berlin",
+    "checkin": "2027-02-09",
+    "checkout": "2027-02-12",
+    "adults": 4,
+    "children": 1,
+    "budget": 4350,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Berlin, 2027-02-09 to 2027-02-12, 4 adults, 1 child, budget 4350, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1977
+   }
+  },
+  {
+   "id": "trip_12",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "New York",
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-18",
+    "adults": 2,
+    "children": 0,
+    "budget": 4900,
+    "interests": [
+     "history",
+     "walking"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to New York, 2027-02-12 to 2027-02-18, 2 adults, budget 4900, history and walking",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2220
+   }
+  },
+  {
+   "id": "trip_13",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Casablanca",
+    "destination": "Tokyo",
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-18",
+    "adults": 2,
+    "children": 0,
+    "budget": 2750,
+    "interests": [
+     "culture",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Casablanca to Tokyo, 2027-02-15 to 2027-02-18, 2 adults, budget 2750, culture and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1832
+   }
+  },
+  {
+   "id": "trip_14",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Casablanca",
+    "checkin": "2027-02-18",
+    "checkout": "2027-02-23",
+    "adults": 4,
+    "children": 1,
+    "budget": 1800,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Casablanca, 2027-02-18 to 2027-02-23, 4 adults, 1 child, budget 1800, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1582
+   }
+  },
+  {
+   "id": "trip_15",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Paris",
+    "destination": "Casablanca",
+    "checkin": "2027-02-21",
+    "checkout": "2027-02-27",
+    "adults": 2,
+    "children": 2,
+    "budget": 3950,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Casablanca, 2027-02-21 to 2027-02-27, 2 adults, 2 children, budget 3950, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1801
+   }
+  },
+  {
+   "id": "trip_16",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Madrid",
+    "destination": "Casablanca",
+    "checkin": "2027-02-24",
+    "checkout": "2027-03-02",
+    "adults": 4,
+    "children": 1,
+    "budget": 3100,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Madrid to Casablanca, 2027-02-24 to 2027-03-02, 4 adults, 1 child, budget 3100, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2066
+   }
+  },
+  {
+   "id": "trip_17",
+   "difficulty": "infeasible",
+   "request": {
+    "origin": "Barcelona",
+    "destination": "Casablanca",
+    "checkin": "2027-02-27",
+    "checkout": "2027-03-04",
+    "adults": 4,
+    "children": 1,
+    "budget": 1050,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Barcelona to Casablanca, 2027-02-27 to 2027-03-04, 4 adults, 1 child, budget 1050, family and parks",
+   "expected": {
+    "feasible": false,
+    "approx_min_cost_usd": 1947
+   }
+  },
+  {
+   "id": "trip_18",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Rome",
+    "destination": "Casablanca",
+    "checkin": "2027-03-02",
+    "checkout": "2027-03-07",
+    "adults": 2,
+    "children": 0,
+    "budget": 1100,
+    "interests": [
+     "nightlife",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Rome to Casablanca, 2027-03-02 to 2027-03-07, 2 adults, budget 1100, nightlife and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 972
+   }
+  },
+  {
+   "id": "trip_19",
+   "difficulty": "medium",
+   "request": {
+    "origin": "London",
+    "destination": "Casablanca",
+    "checkin": "2027-03-05",
+    "checkout": "2027-03-10",
+    "adults": 3,
+    "children": 2,
+    "budget": 3450,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Casablanca, 2027-03-05 to 2027-03-10, 3 adults, 2 children, budget 3450, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2314
+   }
+  },
+  {
+   "id": "trip_20",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Lisbon",
+    "destination": "Casablanca",
+    "checkin": "2027-03-08",
+    "checkout": "2027-03-11",
+    "adults": 2,
+    "children": 0,
+    "budget": 1150,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Lisbon to Casablanca, 2027-03-08 to 2027-03-11, 2 adults, budget 1150, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 526
+   }
+  },
+  {
+   "id": "trip_21",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Istanbul",
+    "destination": "Casablanca",
+    "checkin": "2027-03-11",
+    "checkout": "2027-03-17",
+    "adults": 3,
+    "children": 2,
+    "budget": 6050,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Istanbul to Casablanca, 2027-03-11 to 2027-03-17, 3 adults, 2 children, budget 6050, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2759
+   }
+  },
+  {
+   "id": "trip_22",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Dubai",
+    "destination": "Casablanca",
+    "checkin": "2027-03-14",
+    "checkout": "2027-03-20",
+    "adults": 2,
+    "children": 1,
+    "budget": 4900,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Dubai to Casablanca, 2027-03-14 to 2027-03-20, 2 adults, 1 child, budget 4900, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2229
+   }
+  },
+  {
+   "id": "trip_23",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Amsterdam",
+    "destination": "Casablanca",
+    "checkin": "2027-03-17",
+    "checkout": "2027-03-23",
+    "adults": 2,
+    "children": 0,
+    "budget": 1550,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Amsterdam to Casablanca, 2027-03-17 to 2027-03-23, 2 adults, budget 1550, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1040
+   }
+  },
+  {
+   "id": "trip_24",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Berlin",
+    "destination": "Casablanca",
+    "checkin": "2027-03-20",
+    "checkout": "2027-03-24",
+    "adults": 3,
+    "children": 0,
+    "budget": 1650,
+    "interests": [
+     "museums",
+     "architecture"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Berlin to Casablanca, 2027-03-20 to 2027-03-24, 3 adults, budget 1650, museums and architecture",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1437
+   }
+  },
+  {
+   "id": "trip_25",
+   "difficulty": "easy",
+   "request": {
+    "origin": "New York",
+    "destination": "Casablanca",
+    "checkin": "2027-03-23",
+    "checkout": "2027-03-29",
+    "adults": 2,
+    "children": 1,
+    "budget": 4150,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "New York to Casablanca, 2027-03-23 to 2027-03-29, 2 adults, 1 child, budget 4150, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1890
+   }
+  },
+  {
+   "id": "trip_26",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Tokyo",
+    "destination": "Casablanca",
+    "checkin": "2027-03-26",
+    "checkout": "2027-03-29",
+    "adults": 2,
+    "children": 0,
+    "budget": 3050,
+    "interests": [
+     "museums",
+     "architecture"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Tokyo to Casablanca, 2027-03-26 to 2027-03-29, 2 adults, budget 3050, museums and architecture",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2028
+   }
+  },
+  {
+   "id": "trip_27",
+   "difficulty": "infeasible",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Paris",
+    "checkin": "2027-03-29",
+    "checkout": "2027-04-04",
+    "adults": 2,
+    "children": 2,
+    "budget": 1250,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Paris, 2027-03-29 to 2027-04-04, 2 adults, 2 children, budget 1250, family and parks",
+   "expected": {
+    "feasible": false,
+    "approx_min_cost_usd": 2254
+   }
+  },
+  {
+   "id": "trip_28",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Madrid",
+    "checkin": "2027-04-01",
+    "checkout": "2027-04-04",
+    "adults": 3,
+    "children": 0,
+    "budget": 1300,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Madrid, 2027-04-01 to 2027-04-04, 3 adults, budget 1300, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1124
+   }
+  },
+  {
+   "id": "trip_29",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Barcelona",
+    "checkin": "2027-04-04",
+    "checkout": "2027-04-08",
+    "adults": 2,
+    "children": 2,
+    "budget": 2100,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Barcelona, 2027-04-04 to 2027-04-08, 2 adults, 2 children, budget 2100, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1414
+   }
+  },
+  {
+   "id": "trip_30",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "London",
+    "checkin": "2027-04-07",
+    "checkout": "2027-04-11",
+    "adults": 2,
+    "children": 1,
+    "budget": 3100,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to London, 2027-04-07 to 2027-04-11, 2 adults, 1 child, budget 3100, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1398
+   }
+  },
+  {
+   "id": "trip_31",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Rome",
+    "checkin": "2027-04-10",
+    "checkout": "2027-04-13",
+    "adults": 2,
+    "children": 1,
+    "budget": 2350,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Rome, 2027-04-10 to 2027-04-13, 2 adults, 1 child, budget 2350, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1061
+   }
+  },
+  {
+   "id": "trip_32",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Lisbon",
+    "checkin": "2027-04-13",
+    "checkout": "2027-04-18",
+    "adults": 2,
+    "children": 2,
+    "budget": 3550,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Lisbon, 2027-04-13 to 2027-04-18, 2 adults, 2 children, budget 3550, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1613
+   }
+  },
+  {
+   "id": "trip_33",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Istanbul",
+    "checkin": "2027-04-16",
+    "checkout": "2027-04-20",
+    "adults": 1,
+    "children": 0,
+    "budget": 850,
+    "interests": [
+     "history",
+     "walking"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Istanbul, 2027-04-16 to 2027-04-20, 1 adult, budget 850, history and walking",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 552
+   }
+  },
+  {
+   "id": "trip_34",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Marrakech",
+    "destination": "Dubai",
+    "checkin": "2027-04-19",
+    "checkout": "2027-04-25",
+    "adults": 1,
+    "children": 0,
+    "budget": 1300,
+    "interests": [
+     "culture",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Marrakech to Dubai, 2027-04-19 to 2027-04-25, 1 adult, budget 1300, culture and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1149
+   }
+  },
+  {
+   "id": "trip_35",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Paris",
+    "destination": "Rome",
+    "checkin": "2027-04-22",
+    "checkout": "2027-04-28",
+    "adults": 2,
+    "children": 0,
+    "budget": 2500,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Rome, 2027-04-22 to 2027-04-28, 2 adults, budget 2500, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1145
+   }
+  },
+  {
+   "id": "trip_36",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Paris",
+    "destination": "Madrid",
+    "checkin": "2027-04-25",
+    "checkout": "2027-04-28",
+    "adults": 1,
+    "children": 0,
+    "budget": 600,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Madrid, 2027-04-25 to 2027-04-28, 1 adult, budget 600, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 401
+   }
+  },
+  {
+   "id": "trip_37",
+   "difficulty": "infeasible",
+   "request": {
+    "origin": "Paris",
+    "destination": "Barcelona",
+    "checkin": "2027-04-28",
+    "checkout": "2027-05-04",
+    "adults": 2,
+    "children": 1,
+    "budget": 800,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Barcelona, 2027-04-28 to 2027-05-04, 2 adults, 1 child, budget 800, family and parks",
+   "expected": {
+    "feasible": false,
+    "approx_min_cost_usd": 1449
+   }
+  },
+  {
+   "id": "trip_38",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Paris",
+    "destination": "London",
+    "checkin": "2027-05-01",
+    "checkout": "2027-05-06",
+    "adults": 2,
+    "children": 2,
+    "budget": 1750,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to London, 2027-05-01 to 2027-05-06, 2 adults, 2 children, budget 1750, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1509
+   }
+  },
+  {
+   "id": "trip_39",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Paris",
+    "destination": "Lisbon",
+    "checkin": "2027-05-04",
+    "checkout": "2027-05-10",
+    "adults": 1,
+    "children": 0,
+    "budget": 1050,
+    "interests": [
+     "shopping",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Lisbon, 2027-05-04 to 2027-05-10, 1 adult, budget 1050, shopping and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 704
+   }
+  },
+  {
+   "id": "trip_40",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Paris",
+    "destination": "Amsterdam",
+    "checkin": "2027-05-07",
+    "checkout": "2027-05-12",
+    "adults": 2,
+    "children": 1,
+    "budget": 2600,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Amsterdam, 2027-05-07 to 2027-05-12, 2 adults, 1 child, budget 2600, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1187
+   }
+  },
+  {
+   "id": "trip_41",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Paris",
+    "destination": "Berlin",
+    "checkin": "2027-05-10",
+    "checkout": "2027-05-15",
+    "adults": 1,
+    "children": 0,
+    "budget": 1250,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Berlin, 2027-05-10 to 2027-05-15, 1 adult, budget 1250, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 575
+   }
+  },
+  {
+   "id": "trip_42",
+   "difficulty": "easy",
+   "request": {
+    "origin": "Paris",
+    "destination": "Istanbul",
+    "checkin": "2027-05-13",
+    "checkout": "2027-05-17",
+    "adults": 2,
+    "children": 0,
+    "budget": 2300,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Istanbul, 2027-05-13 to 2027-05-17, 2 adults, budget 2300, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1035
+   }
+  },
+  {
+   "id": "trip_43",
+   "difficulty": "medium",
+   "request": {
+    "origin": "Paris",
+    "destination": "New York",
+    "checkin": "2027-05-16",
+    "checkout": "2027-05-22",
+    "adults": 2,
+    "children": 2,
+    "budget": 4850,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to New York, 2027-05-16 to 2027-05-22, 2 adults, 2 children, budget 4850, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 3242
+   }
+  },
+  {
+   "id": "trip_44",
+   "difficulty": "tight",
+   "request": {
+    "origin": "Paris",
+    "destination": "Tokyo",
+    "checkin": "2027-05-19",
+    "checkout": "2027-05-22",
+    "adults": 1,
+    "children": 0,
+    "budget": 1050,
+    "interests": [
+     "beach",
+     "relaxation"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "Paris to Tokyo, 2027-05-19 to 2027-05-22, 1 adult, budget 1050, beach and relaxation",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 922
+   }
+  },
+  {
+   "id": "trip_45",
+   "difficulty": "easy",
+   "request": {
+    "origin": "London",
+    "destination": "Paris",
+    "checkin": "2027-05-22",
+    "checkout": "2027-05-26",
+    "adults": 2,
+    "children": 0,
+    "budget": 1850,
+    "interests": [
+     "culture",
+     "food"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Paris, 2027-05-22 to 2027-05-26, 2 adults, budget 1850, culture and food",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 843
+   }
+  },
+  {
+   "id": "trip_46",
+   "difficulty": "medium",
+   "request": {
+    "origin": "London",
+    "destination": "Rome",
+    "checkin": "2027-05-25",
+    "checkout": "2027-05-31",
+    "adults": 3,
+    "children": 1,
+    "budget": 3350,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Rome, 2027-05-25 to 2027-05-31, 3 adults, 1 child, budget 3350, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 2249
+   }
+  },
+  {
+   "id": "trip_47",
+   "difficulty": "infeasible",
+   "request": {
+    "origin": "London",
+    "destination": "Madrid",
+    "checkin": "2027-05-28",
+    "checkout": "2027-06-02",
+    "adults": 2,
+    "children": 1,
+    "budget": 700,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Madrid, 2027-05-28 to 2027-06-02, 2 adults, 1 child, budget 700, family and parks",
+   "expected": {
+    "feasible": false,
+    "approx_min_cost_usd": 1278
+   }
+  },
+  {
+   "id": "trip_48",
+   "difficulty": "tight",
+   "request": {
+    "origin": "London",
+    "destination": "New York",
+    "checkin": "2027-05-31",
+    "checkout": "2027-06-05",
+    "adults": 1,
+    "children": 0,
+    "budget": 1350,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to New York, 2027-05-31 to 2027-06-05, 1 adult, budget 1350, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 1175
+   }
+  },
+  {
+   "id": "trip_49",
+   "difficulty": "medium",
+   "request": {
+    "origin": "London",
+    "destination": "Dubai",
+    "checkin": "2027-06-03",
+    "checkout": "2027-06-07",
+    "adults": 4,
+    "children": 0,
+    "budget": 4700,
+    "interests": [
+     "nature",
+     "photography"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Dubai, 2027-06-03 to 2027-06-07, 4 adults, budget 4700, nature and photography",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 3136
+   }
+  },
+  {
+   "id": "trip_50",
+   "difficulty": "easy",
+   "request": {
+    "origin": "London",
+    "destination": "Tokyo",
+    "checkin": "2027-06-06",
+    "checkout": "2027-06-10",
+    "adults": 4,
+    "children": 2,
+    "budget": 11650,
+    "interests": [
+     "family",
+     "parks"
+    ],
+    "cabin_class": "economy"
+   },
+   "message": "London to Tokyo, 2027-06-06 to 2027-06-10, 4 adults, 2 children, budget 11650, family and parks",
+   "expected": {
+    "feasible": true,
+    "approx_min_cost_usd": 5307
+   }
+  }
+ ]
+}

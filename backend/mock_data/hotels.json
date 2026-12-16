@@ -1,0 +1,1297 @@
+{
+ "meta": {
+  "simulated": true,
+  "currency": "USD",
+  "note": "Fictional data for offline testing; not real offers."
+ },
+ "hotels": {
+  "Casablanca": [
+   {
+    "name": "Iris Residence Casablanca",
+    "rating": 8.1,
+    "reviews": 2084,
+    "price_per_night": 64,
+    "lat": 33.54097,
+    "lon": -7.55159,
+    "tier": "mid"
+   },
+   {
+    "name": "Kasbah Hotel Casablanca",
+    "rating": 7.0,
+    "reviews": 7539,
+    "price_per_night": 37,
+    "lat": 33.59021,
+    "lon": -7.55439,
+    "tier": "budget"
+   },
+   {
+    "name": "Grand Meridian Residence Casablanca",
+    "rating": 8.2,
+    "reviews": 8584,
+    "price_per_night": 57,
+    "lat": 33.53598,
+    "lon": -7.60425,
+    "tier": "mid"
+   },
+   {
+    "name": "Belvedere Hotel Casablanca",
+    "rating": 8.5,
+    "reviews": 5698,
+    "price_per_night": 56,
+    "lat": 33.53482,
+    "lon": -7.62817,
+    "tier": "mid"
+   },
+   {
+    "name": "Luna Hotel Casablanca",
+    "rating": 8.1,
+    "reviews": 1260,
+    "price_per_night": 54,
+    "lat": 33.58832,
+    "lon": -7.55482,
+    "tier": "mid"
+   },
+   {
+    "name": "Dune Suites Casablanca",
+    "rating": 8.6,
+    "reviews": 1567,
+    "price_per_night": 51,
+    "lat": 33.55725,
+    "lon": -7.58849,
+    "tier": "mid"
+   },
+   {
+    "name": "Aurora Suites Casablanca",
+    "rating": 7.1,
+    "reviews": 3433,
+    "price_per_night": 28,
+    "lat": 33.5847,
+    "lon": -7.56909,
+    "tier": "budget"
+   },
+   {
+    "name": "Estrella Inn Casablanca",
+    "rating": 7.3,
+    "reviews": 5665,
+    "price_per_night": 31,
+    "lat": 33.59508,
+    "lon": -7.57509,
+    "tier": "budget"
+   },
+   {
+    "name": "Maison Verte Inn Casablanca",
+    "rating": 7.1,
+    "reviews": 4196,
+    "price_per_night": 28,
+    "lat": 33.56685,
+    "lon": -7.55586,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Inn Casablanca",
+    "rating": 7.5,
+    "reviews": 5650,
+    "price_per_night": 29,
+    "lat": 33.56019,
+    "lon": -7.57292,
+    "tier": "budget"
+   }
+  ],
+  "Marrakech": [
+   {
+    "name": "Nomad Suites Marrakech",
+    "rating": 8.5,
+    "reviews": 7082,
+    "price_per_night": 54,
+    "lat": 31.66329,
+    "lon": -7.94242,
+    "tier": "mid"
+   },
+   {
+    "name": "Panorama Inn Marrakech",
+    "rating": 7.5,
+    "reviews": 2014,
+    "price_per_night": 31,
+    "lat": 31.61337,
+    "lon": -7.98932,
+    "tier": "budget"
+   },
+   {
+    "name": "Kasbah Hotel Marrakech",
+    "rating": 8.9,
+    "reviews": 6074,
+    "price_per_night": 99,
+    "lat": 31.63177,
+    "lon": -7.98908,
+    "tier": "upscale"
+   },
+   {
+    "name": "Luna Residence Marrakech",
+    "rating": 6.9,
+    "reviews": 5902,
+    "price_per_night": 32,
+    "lat": 31.66116,
+    "lon": -8.02884,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Hotel Marrakech",
+    "rating": 7.6,
+    "reviews": 619,
+    "price_per_night": 29,
+    "lat": 31.66714,
+    "lon": -7.97605,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Hotel Marrakech",
+    "rating": 8.6,
+    "reviews": 1436,
+    "price_per_night": 60,
+    "lat": 31.64451,
+    "lon": -7.989,
+    "tier": "mid"
+   },
+   {
+    "name": "Belvedere Hotel Marrakech",
+    "rating": 8.1,
+    "reviews": 3959,
+    "price_per_night": 47,
+    "lat": 31.63139,
+    "lon": -7.97274,
+    "tier": "mid"
+   },
+   {
+    "name": "Grand Meridian Inn Marrakech",
+    "rating": 7.2,
+    "reviews": 3641,
+    "price_per_night": 27,
+    "lat": 31.61784,
+    "lon": -7.97759,
+    "tier": "budget"
+   },
+   {
+    "name": "Estrella Hotel Marrakech",
+    "rating": 7.9,
+    "reviews": 6877,
+    "price_per_night": 48,
+    "lat": 31.66669,
+    "lon": -8.01895,
+    "tier": "mid"
+   },
+   {
+    "name": "Dune Residence Marrakech",
+    "rating": 7.5,
+    "reviews": 7933,
+    "price_per_night": 31,
+    "lat": 31.58994,
+    "lon": -7.97918,
+    "tier": "budget"
+   }
+  ],
+  "Paris": [
+   {
+    "name": "Iris Inn Paris",
+    "rating": 7.0,
+    "reviews": 6837,
+    "price_per_night": 91,
+    "lat": 48.84523,
+    "lon": 2.36193,
+    "tier": "budget"
+   },
+   {
+    "name": "Harbor Lights Residence Paris",
+    "rating": 7.9,
+    "reviews": 2439,
+    "price_per_night": 138,
+    "lat": 48.83059,
+    "lon": 2.39703,
+    "tier": "mid"
+   },
+   {
+    "name": "Aurora Hotel Paris",
+    "rating": 7.8,
+    "reviews": 2406,
+    "price_per_night": 91,
+    "lat": 48.86823,
+    "lon": 2.35565,
+    "tier": "budget"
+   },
+   {
+    "name": "Fjord Suites Paris",
+    "rating": 8.1,
+    "reviews": 6291,
+    "price_per_night": 159,
+    "lat": 48.89099,
+    "lon": 2.31966,
+    "tier": "mid"
+   },
+   {
+    "name": "Dune Hotel Paris",
+    "rating": 9.3,
+    "reviews": 339,
+    "price_per_night": 250,
+    "lat": 48.83699,
+    "lon": 2.35373,
+    "tier": "upscale"
+   },
+   {
+    "name": "Panorama Suites Paris",
+    "rating": 8.7,
+    "reviews": 6543,
+    "price_per_night": 272,
+    "lat": 48.87406,
+    "lon": 2.31713,
+    "tier": "upscale"
+   },
+   {
+    "name": "Nomad Inn Paris",
+    "rating": 9.3,
+    "reviews": 1086,
+    "price_per_night": 287,
+    "lat": 48.86176,
+    "lon": 2.31618,
+    "tier": "upscale"
+   },
+   {
+    "name": "Kasbah Residence Paris",
+    "rating": 7.7,
+    "reviews": 2983,
+    "price_per_night": 91,
+    "lat": 48.86044,
+    "lon": 2.31743,
+    "tier": "budget"
+   },
+   {
+    "name": "Luna Hotel Paris",
+    "rating": 7.8,
+    "reviews": 4296,
+    "price_per_night": 180,
+    "lat": 48.87932,
+    "lon": 2.32706,
+    "tier": "mid"
+   },
+   {
+    "name": "Juniper Suites Paris",
+    "rating": 8.0,
+    "reviews": 7718,
+    "price_per_night": 151,
+    "lat": 48.88786,
+    "lon": 2.37878,
+    "tier": "mid"
+   }
+  ],
+  "Madrid": [
+   {
+    "name": "Maison Verte Hotel Madrid",
+    "rating": 8.5,
+    "reviews": 7746,
+    "price_per_night": 110,
+    "lat": 40.37872,
+    "lon": -3.7387,
+    "tier": "mid"
+   },
+   {
+    "name": "Fjord Inn Madrid",
+    "rating": 8.5,
+    "reviews": 4965,
+    "price_per_night": 99,
+    "lat": 40.39502,
+    "lon": -3.66043,
+    "tier": "mid"
+   },
+   {
+    "name": "Luna Suites Madrid",
+    "rating": 7.9,
+    "reviews": 7387,
+    "price_per_night": 113,
+    "lat": 40.43526,
+    "lon": -3.71165,
+    "tier": "mid"
+   },
+   {
+    "name": "Kasbah Suites Madrid",
+    "rating": 7.3,
+    "reviews": 7414,
+    "price_per_night": 57,
+    "lat": 40.38274,
+    "lon": -3.68077,
+    "tier": "budget"
+   },
+   {
+    "name": "Nomad Suites Madrid",
+    "rating": 7.5,
+    "reviews": 1055,
+    "price_per_night": 57,
+    "lat": 40.41975,
+    "lon": -3.69431,
+    "tier": "budget"
+   },
+   {
+    "name": "Grand Meridian Hotel Madrid",
+    "rating": 7.4,
+    "reviews": 3996,
+    "price_per_night": 65,
+    "lat": 40.43405,
+    "lon": -3.70087,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Suites Madrid",
+    "rating": 8.6,
+    "reviews": 7921,
+    "price_per_night": 119,
+    "lat": 40.39559,
+    "lon": -3.71287,
+    "tier": "mid"
+   },
+   {
+    "name": "Estrella Hotel Madrid",
+    "rating": 7.4,
+    "reviews": 3245,
+    "price_per_night": 58,
+    "lat": 40.45106,
+    "lon": -3.71972,
+    "tier": "budget"
+   },
+   {
+    "name": "Panorama Inn Madrid",
+    "rating": 7.0,
+    "reviews": 746,
+    "price_per_night": 64,
+    "lat": 40.3816,
+    "lon": -3.66442,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Inn Madrid",
+    "rating": 7.8,
+    "reviews": 936,
+    "price_per_night": 108,
+    "lat": 40.44915,
+    "lon": -3.69981,
+    "tier": "mid"
+   }
+  ],
+  "Barcelona": [
+   {
+    "name": "Grand Meridian Suites Barcelona",
+    "rating": 8.3,
+    "reviews": 7646,
+    "price_per_night": 130,
+    "lat": 41.37678,
+    "lon": 2.19729,
+    "tier": "mid"
+   },
+   {
+    "name": "Harbor Lights Residence Barcelona",
+    "rating": 8.5,
+    "reviews": 4617,
+    "price_per_night": 115,
+    "lat": 41.4023,
+    "lon": 2.14585,
+    "tier": "mid"
+   },
+   {
+    "name": "Luna Suites Barcelona",
+    "rating": 7.6,
+    "reviews": 5307,
+    "price_per_night": 74,
+    "lat": 41.36868,
+    "lon": 2.16797,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Residence Barcelona",
+    "rating": 7.4,
+    "reviews": 6120,
+    "price_per_night": 59,
+    "lat": 41.41857,
+    "lon": 2.15712,
+    "tier": "budget"
+   },
+   {
+    "name": "Estrella Suites Barcelona",
+    "rating": 8.4,
+    "reviews": 3608,
+    "price_per_night": 128,
+    "lat": 41.41256,
+    "lon": 2.20722,
+    "tier": "mid"
+   },
+   {
+    "name": "Panorama Hotel Barcelona",
+    "rating": 8.3,
+    "reviews": 4659,
+    "price_per_night": 106,
+    "lat": 41.37878,
+    "lon": 2.21228,
+    "tier": "mid"
+   },
+   {
+    "name": "Iris Suites Barcelona",
+    "rating": 7.9,
+    "reviews": 4656,
+    "price_per_night": 104,
+    "lat": 41.35422,
+    "lon": 2.16162,
+    "tier": "mid"
+   },
+   {
+    "name": "Maison Verte Residence Barcelona",
+    "rating": 9.0,
+    "reviews": 4756,
+    "price_per_night": 247,
+    "lat": 41.42374,
+    "lon": 2.12425,
+    "tier": "upscale"
+   },
+   {
+    "name": "Juniper Suites Barcelona",
+    "rating": 8.4,
+    "reviews": 3272,
+    "price_per_night": 107,
+    "lat": 41.36364,
+    "lon": 2.13579,
+    "tier": "mid"
+   },
+   {
+    "name": "Fjord Hotel Barcelona",
+    "rating": 9.3,
+    "reviews": 4790,
+    "price_per_night": 292,
+    "lat": 41.36025,
+    "lon": 2.15911,
+    "tier": "upscale"
+   }
+  ],
+  "Rome": [
+   {
+    "name": "Grand Meridian Hotel Rome",
+    "rating": 8.5,
+    "reviews": 8171,
+    "price_per_night": 132,
+    "lat": 41.88453,
+    "lon": 12.47641,
+    "tier": "mid"
+   },
+   {
+    "name": "Estrella Suites Rome",
+    "rating": 7.9,
+    "reviews": 4586,
+    "price_per_night": 112,
+    "lat": 41.92527,
+    "lon": 12.45035,
+    "tier": "mid"
+   },
+   {
+    "name": "Harbor Lights Hotel Rome",
+    "rating": 8.6,
+    "reviews": 4747,
+    "price_per_night": 247,
+    "lat": 41.89827,
+    "lon": 12.49352,
+    "tier": "upscale"
+   },
+   {
+    "name": "Dune Residence Rome",
+    "rating": 7.5,
+    "reviews": 1018,
+    "price_per_night": 62,
+    "lat": 41.92201,
+    "lon": 12.53526,
+    "tier": "budget"
+   },
+   {
+    "name": "Olive Garden Suites Rome",
+    "rating": 7.9,
+    "reviews": 2669,
+    "price_per_night": 119,
+    "lat": 41.8962,
+    "lon": 12.47871,
+    "tier": "mid"
+   },
+   {
+    "name": "Iris Inn Rome",
+    "rating": 7.3,
+    "reviews": 957,
+    "price_per_night": 67,
+    "lat": 41.93756,
+    "lon": 12.51764,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Suites Rome",
+    "rating": 8.0,
+    "reviews": 3296,
+    "price_per_night": 129,
+    "lat": 41.88173,
+    "lon": 12.46987,
+    "tier": "mid"
+   },
+   {
+    "name": "Luna Residence Rome",
+    "rating": 8.1,
+    "reviews": 1737,
+    "price_per_night": 140,
+    "lat": 41.92413,
+    "lon": 12.45809,
+    "tier": "mid"
+   },
+   {
+    "name": "Fjord Inn Rome",
+    "rating": 8.6,
+    "reviews": 6718,
+    "price_per_night": 112,
+    "lat": 41.91162,
+    "lon": 12.5363,
+    "tier": "mid"
+   },
+   {
+    "name": "Aurora Residence Rome",
+    "rating": 7.8,
+    "reviews": 7802,
+    "price_per_night": 141,
+    "lat": 41.88458,
+    "lon": 12.49935,
+    "tier": "mid"
+   }
+  ],
+  "London": [
+   {
+    "name": "Panorama Residence London",
+    "rating": 7.2,
+    "reviews": 1755,
+    "price_per_night": 107,
+    "lat": 51.46933,
+    "lon": -0.07877,
+    "tier": "budget"
+   },
+   {
+    "name": "Olive Garden Suites London",
+    "rating": 7.4,
+    "reviews": 5755,
+    "price_per_night": 96,
+    "lat": 51.50222,
+    "lon": -0.11056,
+    "tier": "budget"
+   },
+   {
+    "name": "Grand Meridian Suites London",
+    "rating": 7.7,
+    "reviews": 5241,
+    "price_per_night": 87,
+    "lat": 51.4821,
+    "lon": -0.17532,
+    "tier": "budget"
+   },
+   {
+    "name": "Juniper Hotel London",
+    "rating": 8.1,
+    "reviews": 427,
+    "price_per_night": 166,
+    "lat": 51.54005,
+    "lon": -0.0786,
+    "tier": "mid"
+   },
+   {
+    "name": "Estrella Hotel London",
+    "rating": 7.6,
+    "reviews": 1516,
+    "price_per_night": 90,
+    "lat": 51.47288,
+    "lon": -0.14645,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Suites London",
+    "rating": 8.5,
+    "reviews": 2627,
+    "price_per_night": 179,
+    "lat": 51.52601,
+    "lon": -0.15631,
+    "tier": "mid"
+   },
+   {
+    "name": "Cedar House Inn London",
+    "rating": 7.5,
+    "reviews": 676,
+    "price_per_night": 93,
+    "lat": 51.50498,
+    "lon": -0.15637,
+    "tier": "budget"
+   },
+   {
+    "name": "Nomad Inn London",
+    "rating": 9.2,
+    "reviews": 1497,
+    "price_per_night": 430,
+    "lat": 51.46723,
+    "lon": -0.09505,
+    "tier": "upscale"
+   },
+   {
+    "name": "Belvedere Suites London",
+    "rating": 9.1,
+    "reviews": 3391,
+    "price_per_night": 334,
+    "lat": 51.53892,
+    "lon": -0.1193,
+    "tier": "upscale"
+   },
+   {
+    "name": "Maison Verte Inn London",
+    "rating": 7.8,
+    "reviews": 4090,
+    "price_per_night": 204,
+    "lat": 51.54084,
+    "lon": -0.17241,
+    "tier": "mid"
+   }
+  ],
+  "Lisbon": [
+   {
+    "name": "Juniper Hotel Lisbon",
+    "rating": 8.1,
+    "reviews": 5489,
+    "price_per_night": 87,
+    "lat": 38.69328,
+    "lon": -9.108,
+    "tier": "mid"
+   },
+   {
+    "name": "Kasbah Hotel Lisbon",
+    "rating": 8.2,
+    "reviews": 4308,
+    "price_per_night": 112,
+    "lat": 38.6995,
+    "lon": -9.17655,
+    "tier": "mid"
+   },
+   {
+    "name": "Dune Residence Lisbon",
+    "rating": 7.5,
+    "reviews": 5818,
+    "price_per_night": 55,
+    "lat": 38.72045,
+    "lon": -9.1048,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Inn Lisbon",
+    "rating": 8.2,
+    "reviews": 7997,
+    "price_per_night": 96,
+    "lat": 38.72431,
+    "lon": -9.09723,
+    "tier": "mid"
+   },
+   {
+    "name": "Nomad Inn Lisbon",
+    "rating": 7.1,
+    "reviews": 5962,
+    "price_per_night": 61,
+    "lat": 38.74946,
+    "lon": -9.12233,
+    "tier": "budget"
+   },
+   {
+    "name": "Harbor Lights Inn Lisbon",
+    "rating": 7.9,
+    "reviews": 7660,
+    "price_per_night": 111,
+    "lat": 38.68364,
+    "lon": -9.17026,
+    "tier": "mid"
+   },
+   {
+    "name": "Fjord Inn Lisbon",
+    "rating": 7.9,
+    "reviews": 6269,
+    "price_per_night": 99,
+    "lat": 38.71049,
+    "lon": -9.16438,
+    "tier": "mid"
+   },
+   {
+    "name": "Cedar House Residence Lisbon",
+    "rating": 9.2,
+    "reviews": 3879,
+    "price_per_night": 238,
+    "lat": 38.76065,
+    "lon": -9.12854,
+    "tier": "upscale"
+   },
+   {
+    "name": "Grand Meridian Hotel Lisbon",
+    "rating": 8.9,
+    "reviews": 3934,
+    "price_per_night": 210,
+    "lat": 38.73684,
+    "lon": -9.14323,
+    "tier": "upscale"
+   },
+   {
+    "name": "Luna Inn Lisbon",
+    "rating": 7.8,
+    "reviews": 8505,
+    "price_per_night": 94,
+    "lat": 38.68998,
+    "lon": -9.11208,
+    "tier": "mid"
+   }
+  ],
+  "Istanbul": [
+   {
+    "name": "Kasbah Suites Istanbul",
+    "rating": 9.0,
+    "reviews": 4551,
+    "price_per_night": 156,
+    "lat": 41.02323,
+    "lon": 28.9828,
+    "tier": "upscale"
+   },
+   {
+    "name": "Juniper Suites Istanbul",
+    "rating": 7.9,
+    "reviews": 8473,
+    "price_per_night": 81,
+    "lat": 41.04371,
+    "lon": 28.9853,
+    "tier": "mid"
+   },
+   {
+    "name": "Maison Verte Residence Istanbul",
+    "rating": 8.5,
+    "reviews": 6958,
+    "price_per_night": 74,
+    "lat": 40.99477,
+    "lon": 29.01736,
+    "tier": "mid"
+   },
+   {
+    "name": "Grand Meridian Hotel Istanbul",
+    "rating": 8.2,
+    "reviews": 5720,
+    "price_per_night": 80,
+    "lat": 41.01382,
+    "lon": 28.96438,
+    "tier": "mid"
+   },
+   {
+    "name": "Panorama Inn Istanbul",
+    "rating": 7.0,
+    "reviews": 8107,
+    "price_per_night": 50,
+    "lat": 40.9774,
+    "lon": 28.94061,
+    "tier": "budget"
+   },
+   {
+    "name": "Nomad Inn Istanbul",
+    "rating": 8.5,
+    "reviews": 5263,
+    "price_per_night": 86,
+    "lat": 41.03446,
+    "lon": 29.00895,
+    "tier": "mid"
+   },
+   {
+    "name": "Estrella Inn Istanbul",
+    "rating": 8.6,
+    "reviews": 4073,
+    "price_per_night": 187,
+    "lat": 40.98694,
+    "lon": 28.98119,
+    "tier": "upscale"
+   },
+   {
+    "name": "Fjord Residence Istanbul",
+    "rating": 8.9,
+    "reviews": 4812,
+    "price_per_night": 170,
+    "lat": 40.9914,
+    "lon": 28.98298,
+    "tier": "upscale"
+   },
+   {
+    "name": "Luna Suites Istanbul",
+    "rating": 7.2,
+    "reviews": 3550,
+    "price_per_night": 41,
+    "lat": 41.03888,
+    "lon": 28.94576,
+    "tier": "budget"
+   },
+   {
+    "name": "Olive Garden Inn Istanbul",
+    "rating": 8.3,
+    "reviews": 5832,
+    "price_per_night": 85,
+    "lat": 41.03841,
+    "lon": 29.01954,
+    "tier": "mid"
+   }
+  ],
+  "Dubai": [
+   {
+    "name": "Juniper Residence Dubai",
+    "rating": 8.4,
+    "reviews": 6764,
+    "price_per_night": 155,
+    "lat": 25.21776,
+    "lon": 55.29579,
+    "tier": "mid"
+   },
+   {
+    "name": "Estrella Suites Dubai",
+    "rating": 7.6,
+    "reviews": 1066,
+    "price_per_night": 70,
+    "lat": 25.2158,
+    "lon": 55.26509,
+    "tier": "budget"
+   },
+   {
+    "name": "Belvedere Inn Dubai",
+    "rating": 7.9,
+    "reviews": 3579,
+    "price_per_night": 124,
+    "lat": 25.23779,
+    "lon": 55.30413,
+    "tier": "mid"
+   },
+   {
+    "name": "Grand Meridian Suites Dubai",
+    "rating": 8.1,
+    "reviews": 396,
+    "price_per_night": 118,
+    "lat": 25.16863,
+    "lon": 55.27114,
+    "tier": "mid"
+   },
+   {
+    "name": "Maison Verte Residence Dubai",
+    "rating": 9.3,
+    "reviews": 7366,
+    "price_per_night": 336,
+    "lat": 25.20821,
+    "lon": 55.31914,
+    "tier": "upscale"
+   },
+   {
+    "name": "Cedar House Residence Dubai",
+    "rating": 8.1,
+    "reviews": 3761,
+    "price_per_night": 147,
+    "lat": 25.2037,
+    "lon": 55.23651,
+    "tier": "mid"
+   },
+   {
+    "name": "Aurora Inn Dubai",
+    "rating": 8.5,
+    "reviews": 7469,
+    "price_per_night": 117,
+    "lat": 25.21097,
+    "lon": 55.24604,
+    "tier": "mid"
+   },
+   {
+    "name": "Iris Suites Dubai",
+    "rating": 7.8,
+    "reviews": 2411,
+    "price_per_night": 133,
+    "lat": 25.17715,
+    "lon": 55.24104,
+    "tier": "mid"
+   },
+   {
+    "name": "Nomad Residence Dubai",
+    "rating": 6.9,
+    "reviews": 1021,
+    "price_per_night": 82,
+    "lat": 25.19675,
+    "lon": 55.28871,
+    "tier": "budget"
+   },
+   {
+    "name": "Fjord Residence Dubai",
+    "rating": 7.1,
+    "reviews": 1621,
+    "price_per_night": 83,
+    "lat": 25.20721,
+    "lon": 55.22854,
+    "tier": "budget"
+   }
+  ],
+  "Amsterdam": [
+   {
+    "name": "Harbor Lights Residence Amsterdam",
+    "rating": 7.9,
+    "reviews": 2683,
+    "price_per_night": 161,
+    "lat": 52.36019,
+    "lon": 4.91695,
+    "tier": "mid"
+   },
+   {
+    "name": "Belvedere Residence Amsterdam",
+    "rating": 8.8,
+    "reviews": 2975,
+    "price_per_night": 380,
+    "lat": 52.3476,
+    "lon": 4.9386,
+    "tier": "upscale"
+   },
+   {
+    "name": "Cedar House Hotel Amsterdam",
+    "rating": 7.3,
+    "reviews": 3066,
+    "price_per_night": 75,
+    "lat": 52.34586,
+    "lon": 4.94106,
+    "tier": "budget"
+   },
+   {
+    "name": "Kasbah Inn Amsterdam",
+    "rating": 9.1,
+    "reviews": 3742,
+    "price_per_night": 268,
+    "lat": 52.38548,
+    "lon": 4.91528,
+    "tier": "upscale"
+   },
+   {
+    "name": "Maison Verte Suites Amsterdam",
+    "rating": 7.9,
+    "reviews": 2124,
+    "price_per_night": 172,
+    "lat": 52.32973,
+    "lon": 4.869,
+    "tier": "mid"
+   },
+   {
+    "name": "Fjord Suites Amsterdam",
+    "rating": 7.0,
+    "reviews": 738,
+    "price_per_night": 99,
+    "lat": 52.39128,
+    "lon": 4.8659,
+    "tier": "budget"
+   },
+   {
+    "name": "Panorama Hotel Amsterdam",
+    "rating": 7.0,
+    "reviews": 1714,
+    "price_per_night": 89,
+    "lat": 52.34446,
+    "lon": 4.90684,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Residence Amsterdam",
+    "rating": 8.5,
+    "reviews": 4077,
+    "price_per_night": 137,
+    "lat": 52.3817,
+    "lon": 4.92929,
+    "tier": "mid"
+   },
+   {
+    "name": "Nomad Residence Amsterdam",
+    "rating": 7.3,
+    "reviews": 7955,
+    "price_per_night": 98,
+    "lat": 52.38276,
+    "lon": 4.95074,
+    "tier": "budget"
+   },
+   {
+    "name": "Iris Suites Amsterdam",
+    "rating": 7.0,
+    "reviews": 5544,
+    "price_per_night": 80,
+    "lat": 52.36367,
+    "lon": 4.94735,
+    "tier": "budget"
+   }
+  ],
+  "Berlin": [
+   {
+    "name": "Luna Hotel Berlin",
+    "rating": 7.1,
+    "reviews": 4262,
+    "price_per_night": 49,
+    "lat": 52.48766,
+    "lon": 13.40136,
+    "tier": "budget"
+   },
+   {
+    "name": "Juniper Residence Berlin",
+    "rating": 7.4,
+    "reviews": 8887,
+    "price_per_night": 64,
+    "lat": 52.5072,
+    "lon": 13.37201,
+    "tier": "budget"
+   },
+   {
+    "name": "Dune Suites Berlin",
+    "rating": 7.4,
+    "reviews": 2654,
+    "price_per_night": 49,
+    "lat": 52.50336,
+    "lon": 13.37557,
+    "tier": "budget"
+   },
+   {
+    "name": "Aurora Hotel Berlin",
+    "rating": 9.2,
+    "reviews": 5011,
+    "price_per_night": 187,
+    "lat": 52.51954,
+    "lon": 13.42338,
+    "tier": "upscale"
+   },
+   {
+    "name": "Panorama Inn Berlin",
+    "rating": 7.2,
+    "reviews": 1550,
+    "price_per_night": 63,
+    "lat": 52.49522,
+    "lon": 13.38204,
+    "tier": "budget"
+   },
+   {
+    "name": "Estrella Residence Berlin",
+    "rating": 9.1,
+    "reviews": 429,
+    "price_per_night": 176,
+    "lat": 52.55717,
+    "lon": 13.44653,
+    "tier": "upscale"
+   },
+   {
+    "name": "Harbor Lights Residence Berlin",
+    "rating": 7.1,
+    "reviews": 5675,
+    "price_per_night": 54,
+    "lat": 52.4943,
+    "lon": 13.41449,
+    "tier": "budget"
+   },
+   {
+    "name": "Belvedere Hotel Berlin",
+    "rating": 7.0,
+    "reviews": 1366,
+    "price_per_night": 58,
+    "lat": 52.48498,
+    "lon": 13.4068,
+    "tier": "budget"
+   },
+   {
+    "name": "Kasbah Hotel Berlin",
+    "rating": 8.6,
+    "reviews": 6390,
+    "price_per_night": 173,
+    "lat": 52.51979,
+    "lon": 13.44771,
+    "tier": "upscale"
+   },
+   {
+    "name": "Grand Meridian Residence Berlin",
+    "rating": 6.9,
+    "reviews": 3791,
+    "price_per_night": 66,
+    "lat": 52.54871,
+    "lon": 13.39538,
+    "tier": "budget"
+   }
+  ],
+  "New York": [
+   {
+    "name": "Maison Verte Residence New York",
+    "rating": 8.5,
+    "reviews": 6330,
+    "price_per_night": 220,
+    "lat": 40.70791,
+    "lon": -74.02831,
+    "tier": "mid"
+   },
+   {
+    "name": "Kasbah Suites New York",
+    "rating": 9.1,
+    "reviews": 7622,
+    "price_per_night": 480,
+    "lat": 40.70914,
+    "lon": -73.98537,
+    "tier": "upscale"
+   },
+   {
+    "name": "Luna Inn New York",
+    "rating": 7.8,
+    "reviews": 896,
+    "price_per_night": 254,
+    "lat": 40.7347,
+    "lon": -73.98549,
+    "tier": "mid"
+   },
+   {
+    "name": "Olive Garden Inn New York",
+    "rating": 9.0,
+    "reviews": 742,
+    "price_per_night": 445,
+    "lat": 40.7459,
+    "lon": -73.99456,
+    "tier": "upscale"
+   },
+   {
+    "name": "Nomad Suites New York",
+    "rating": 7.9,
+    "reviews": 7911,
+    "price_per_night": 202,
+    "lat": 40.68618,
+    "lon": -73.97388,
+    "tier": "mid"
+   },
+   {
+    "name": "Harbor Lights Suites New York",
+    "rating": 9.0,
+    "reviews": 6446,
+    "price_per_night": 430,
+    "lat": 40.70512,
+    "lon": -74.01443,
+    "tier": "upscale"
+   },
+   {
+    "name": "Estrella Suites New York",
+    "rating": 8.0,
+    "reviews": 7192,
+    "price_per_night": 231,
+    "lat": 40.71591,
+    "lon": -74.03616,
+    "tier": "mid"
+   },
+   {
+    "name": "Grand Meridian Residence New York",
+    "rating": 7.3,
+    "reviews": 7910,
+    "price_per_night": 120,
+    "lat": 40.72329,
+    "lon": -74.03784,
+    "tier": "budget"
+   },
+   {
+    "name": "Dune Residence New York",
+    "rating": 8.3,
+    "reviews": 8183,
+    "price_per_night": 204,
+    "lat": 40.69961,
+    "lon": -73.9748,
+    "tier": "mid"
+   },
+   {
+    "name": "Belvedere Inn New York",
+    "rating": 8.0,
+    "reviews": 458,
+    "price_per_night": 232,
+    "lat": 40.74121,
+    "lon": -74.01724,
+    "tier": "mid"
+   }
+  ],
+  "Tokyo": [
+   {
+    "name": "Luna Inn Tokyo",
+    "rating": 7.1,
+    "reviews": 1101,
+    "price_per_night": 78,
+    "lat": 35.7062,
+    "lon": 139.69366,
+    "tier": "budget"
+   },
+   {
+    "name": "Kasbah Residence Tokyo",
+    "rating": 7.1,
+    "reviews": 6495,
+    "price_per_night": 65,
+    "lat": 35.6364,
+    "lon": 139.64737,
+    "tier": "budget"
+   },
+   {
+    "name": "Cedar House Suites Tokyo",
+    "rating": 8.5,
+    "reviews": 4980,
+    "price_per_night": 266,
+    "lat": 35.69467,
+    "lon": 139.67144,
+    "tier": "upscale"
+   },
+   {
+    "name": "Grand Meridian Residence Tokyo",
+    "rating": 8.2,
+    "reviews": 7916,
+    "price_per_night": 133,
+    "lat": 35.68962,
+    "lon": 139.69204,
+    "tier": "mid"
+   },
+   {
+    "name": "Juniper Suites Tokyo",
+    "rating": 8.4,
+    "reviews": 4242,
+    "price_per_night": 146,
+    "lat": 35.68751,
+    "lon": 139.64705,
+    "tier": "mid"
+   },
+   {
+    "name": "Olive Garden Residence Tokyo",
+    "rating": 7.0,
+    "reviews": 1961,
+    "price_per_night": 77,
+    "lat": 35.68076,
+    "lon": 139.64321,
+    "tier": "budget"
+   },
+   {
+    "name": "Nomad Residence Tokyo",
+    "rating": 6.9,
+    "reviews": 2484,
+    "price_per_night": 71,
+    "lat": 35.64404,
+    "lon": 139.60702,
+    "tier": "budget"
+   },
+   {
+    "name": "Harbor Lights Hotel Tokyo",
+    "rating": 8.8,
+    "reviews": 6506,
+    "price_per_night": 233,
+    "lat": 35.64362,
+    "lon": 139.60967,
+    "tier": "upscale"
+   },
+   {
+    "name": "Dune Residence Tokyo",
+    "rating": 7.9,
+    "reviews": 1731,
+    "price_per_night": 128,
+    "lat": 35.71126,
+    "lon": 139.61831,
+    "tier": "mid"
+   },
+   {
+    "name": "Maison Verte Suites Tokyo",
+    "rating": 8.2,
+    "reviews": 2986,
+    "price_per_night": 140,
+    "lat": 35.63781,
+    "lon": 139.61134,
+    "tier": "mid"
+   }
+  ]
+ }
+}
