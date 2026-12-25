@@ -29,11 +29,11 @@ except ImportError:
     pass
 
 RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")
-CURRENCY = os.getenv("CURRENCY", "USD")
+CURRENCY = os.getenv("CURRENCY", "MAD")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.1:8b")
 
-SKY_HOST = "flights-sky.p.rapidapi.com"
+SKY_HOST = "sky-scrapper.p.rapidapi.com"
 BOOKING_HOST = "booking-com15.p.rapidapi.com"
 
 DAILY_SPEND = 40

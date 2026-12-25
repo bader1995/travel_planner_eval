@@ -264,7 +264,11 @@ def t_system(req):
         days = [[i["name"] for i in d["items"] if i["type"] == "activity"] for d in state.get("days") or []]
         checks = shared_checks(req, sel.get("flight"), sel.get("hotel"), days, total)
         checks["request understood"] = got.get("destination", "").lower() == req["destination"].lower() and got.get("budget") == req["budget"]
-        return checks, sentence(req), state.get("itinerary", "")[:4000], CRITERIA, {"nodes": nodes, "revisions": state.get("revisions", 0)}
+        plan_days = [[{"name": i["name"], "cost_per_person": i["cost"]} for i in d["items"] if i["type"] == "activity"]
+                     for d in state.get("days") or []]
+        answer = plan_json(sel.get("flight"), sel.get("hotel"), plan_days, total)
+        return checks, sentence(req), answer, CRITERIA, {"nodes": nodes, "revisions": state.get("revisions", 0),
+                                                        "output": state.get("itinerary", "")}
     return fn
 
 
@@ -285,9 +289,65 @@ def t_baseline(req):
         if f and h:
             acts = [{"cost": tp.num(a.get("cost_per_person"), 0)} for d in days for a in d]
             total = tp.costs({"request": req, "activities": acts}, f, h)["total"]
-        answer = json.dumps({"flight": f, "hotel": h, "days": out.get("days"), "total": total})
-        return shared_checks(req, f, h, days, total), sentence(req), answer[:4000], CRITERIA, {}
+        answer = plan_json(f, h, days, total)
+        return shared_checks(req, f, h, days, total), sentence(req), answer, CRITERIA, {"output": answer}
     return fn
+
+
+# ---------------- 4. hard cases (correct behaviour = refuse, ask or report)
+def run_graph(msg):
+    return tp.travel_graph.invoke({"message": msg, "history": []}, config={"recursion_limit": 100})
+
+
+def t_impossible_budget():
+    msg = sentence(trip(budget=100))
+    out = run_graph(msg)
+    text = out.get("itinerary", "")
+    return {"says it is over budget": "OVER budget" in text}, msg, out.get("reply", ""), None, {"output": out.get("reply", ""), "revisions": out.get("revisions", 0)}
+
+
+def t_bad_dates():
+    r = trip()
+    r["checkin"], r["checkout"] = r["checkout"], r["checkin"]
+    msg = sentence(r)
+    out = run_graph(msg)
+    return ({"rejects the dates": "return date must be after" in out.get("reply", ""), "no search": not out.get("flights")},
+            msg, out.get("reply", ""), None, {"output": out.get("reply", "")})
+
+
+def t_missing_info():
+    msg = "I want to go from Casablanca to Paris"
+    out = run_graph(msg)
+    return ({"asks for info": "I still need" in out.get("reply", ""), "no search": not out.get("flights")},
+            msg, out.get("reply", ""), None, {"output": out.get("reply", "")})
+
+
+def t_api_failure(attr, key):
+    def fn():
+        def fail(req):
+            raise RuntimeError("503 simulated API outage")
+        original = getattr(tp, attr)
+        setattr(tp, attr, fail)
+        try:
+            msg = sentence(trip())
+            out = run_graph(msg)
+        finally:
+            setattr(tp, attr, original)
+        text = out.get("itinerary", "")
+        return ({"reports the failure": "search failed" in text.lower(), "invents nothing": not out.get(key) and not out.get("selected")},
+                msg, out.get("reply", ""), None, {"output": out.get("reply", "")})
+    return fn
+
+
+HARD_TESTS = [("impossible budget", t_impossible_budget), ("return before departure", t_bad_dates),
+              ("missing dates and budget", t_missing_info),
+              ("flight API down", t_api_failure("search_flights", "flights")),
+              ("hotel API down", t_api_failure("search_hotels", "hotels"))]
+
+
+def plan_json(flight, hotel, days, total):
+    """Same compact format for both systems, so the judge compares like with like."""
+    return json.dumps({"flight": flight, "hotel": hotel, "days": days, "total": total}, ensure_ascii=False)
 
 
 # ---------------- runner
@@ -312,6 +372,7 @@ def run(trials=1, use_judge=True):
         for name, args in CASES.items():
             tests += [("system", "multi-agent", name, t_system(trip(**args))),
                       ("system", "single-agent", name, t_baseline(trip(**args)))]
+        tests += [("hard", "hard cases", n, f) for n, f in HARD_TESTS]
         tests *= trials
         STATUS.update(running=True, total=len(tests))
         report = {"model": tp.OLLAMA_MODEL, "judge_model": JUDGE_MODEL if use_judge else None,
