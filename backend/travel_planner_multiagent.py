@@ -29,7 +29,7 @@ except ImportError:
     pass
 
 RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")
-CURRENCY = os.getenv("CURRENCY", "MAD")
+CURRENCY = os.getenv("CURRENCY", "USD")
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.1:8b")
 
