@@ -1,0 +1,4 @@
+python evaluation.py 1
+python evaluation.py 10
+
+python report.py > report.md
